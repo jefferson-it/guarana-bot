@@ -1,0 +1,21 @@
+{
+  "heavy_ids": [
+    "1174180",
+    "271590",
+    "3240220"
+  ],
+  "light_ids": [
+    "1222670"
+  ],
+  "heavy_processes": [
+    "rdr2.exe",
+    "gta5.exe",
+    "gta5_enhanced.e"
+  ],
+  "light_processes": [
+    "ts4_x64.exe",
+    "ts4_dx9_x64.exe",
+    "ts4.exe"
+  ],
+  "unknown_game": "heavy"
+}

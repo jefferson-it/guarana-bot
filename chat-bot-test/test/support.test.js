@@ -1,0 +1,31 @@
+'use strict';
+const test=require('node:test');
+const assert=require('node:assert/strict');
+const {Support}=require('../support');
+test('support follows subscription, benefits, current price and real community queries',async()=>{
+ const s=new Support(), queries=[];
+ const ask=async q=>({status:'ok',source:'faq',faq_id:'o-que-e-o-ita-plus',text:'ITA+ oficial: cosméticos e personalização.'});
+ const lookup=async(kind,query)=>{queries.push([kind,query]);return kind==='plus'?{monthly_cents:2500,monthly_rubies:250,cash_bonus_rubies:25}:{items:query==='ben 10'?[{name:'Fixture Ben 10',slug:'fixture-ben10',member_count:23}]:[]};};
+ const answer=text=>s.answer({key:'user:chat',text,ask,lookup});
+ assert.match((await answer('ITA tem assinatura?')).text,/ITA\+/);
+ assert.match((await answer('Quais benefícios?')).text,/cosméticos/);
+ assert.match((await answer('Quanto custa?')).text,/25,00/);
+ assert.match((await answer('A existe uma comunidade de Ben 10?')).text,/fixture-ben10/);
+ assert.match((await answer('Qual a maior?')).text,/23 membros/);
+ assert.match((await answer('Como entro nela?')).text,/fixture-ben10/);
+ assert.match((await answer('E de Naruto?')).text,/Não encontrei/);
+ assert.match((await answer('A existe disso?')).text,/Não encontrei/);
+ assert.deepEqual(queries.map(x=>x[1]),['','ben 10','ben 10','ben 10','naruto','naruto']);
+});
+test('context isolates users, expires and failures do not invent facts',async()=>{
+ let now=1000;
+ const s=new Support({clock:()=>now});
+ const ask=async text=>({status:'unknown',text});
+ const lookup=async()=>{throw Error('offline');};
+ const answer=(key,text)=>s.answer({key,text,ask,lookup});
+ assert.match((await answer('a','tem comunidade de Ben 10?')).text,/Não consegui consultar/);
+ s.remember('a',{kind:'plus'});
+ assert.equal((await answer('b','Quanto custa?')).text,'Quanto custa?');
+ assert.match((await answer('a','Quanto custa?')).text,/Não consegui consultar o preço/);
+ now+=900001;assert.equal((await answer('a','Quanto custa?')).text,'Quanto custa?');
+});

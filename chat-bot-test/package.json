@@ -1,0 +1,18 @@
+{
+  "name": "guarana-ita-bot",
+  "version": "0.1.0",
+  "private": true,
+  "type": "commonjs",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "start": "bash start.sh",
+    "test": "node --test test/*.test.js",
+    "fallback": "node fallback.js",
+    "test:all": "bash test-all.sh"
+  },
+  "dependencies": {
+    "sdk-ita": "file:../../../sdk-ita"
+  }
+}

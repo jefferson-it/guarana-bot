@@ -1,0 +1,12 @@
+node_modules/
+.vision-venv/
+.env
+.env.*
+!.env.example
+state/
+*.log
+__pycache__/
+
+models/
+
+!.env.fallback.example

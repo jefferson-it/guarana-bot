@@ -1,0 +1,64 @@
+"use strict";
+const test=require("node:test");
+const assert=require("node:assert/strict");
+const fs=require("node:fs/promises");
+const os=require("node:os");
+const path=require("node:path");
+const {SocialQueue}=require("../social-queue");
+const {createQueueWorker}=require("../queue-worker");
+const {State}=require("../state");
+const id=n=>"00000000-0000-4000-8000-"+String(n).padStart(12,"0");
+async function fixture(t){
+ const dir=await fs.mkdtemp(path.join(os.tmpdir(),"guarana-social-"));
+ t.after(()=>fs.rm(dir,{recursive:true,force:true}));
+ let now=Date.now();
+ const clock=()=>now;
+ return {dir,clock,advance:ms=>{now+=ms;},queue:await new SocialQueue(dir,clock).load(),state:await new State(dir).load()};
+}
+test("queue survives reload, groups same user, deduplicates and stores no content",async t=>{
+ const f=await fixture(t);
+ const a={chat:id(1),user:id(2),id:id(3),at:f.clock(),mode:"chat"};
+ await f.queue.enqueue({...a,text:"texto confidencial ficticio"});
+ await f.queue.enqueue({...a,id:id(4)});
+ await f.queue.enqueue({...a,id:id(5),user:id(6)});
+ assert.equal(await f.queue.enqueue(a),false);
+ const batch=await f.queue.next();
+ assert.equal(batch.items.length,2);
+ const reopened=await new SocialQueue(f.dir,f.clock).load();
+ assert.equal((await reopened.next()).key,batch.key);
+ await reopened.finish(batch);
+ assert.equal(reopened.count,1);
+ assert.equal(await reopened.enqueue(a),false);
+ assert.ok(!(await fs.readFile(reopened.file,"utf8")).includes("texto confidencial"));
+});
+test("legacy personalization is removed without losing pending requests",async t=>{
+ const f=await fixture(t);
+ await f.queue.enqueue({chat:id(1),user:id(2),id:id(3),at:f.clock(),mode:"faq"});
+ const old=JSON.parse(await fs.readFile(f.queue.file,"utf8"));
+ old.profiles={legacy:{enabled:true,interactions:3,mood:"magoado"}};
+ await fs.writeFile(f.queue.file,JSON.stringify(old));
+ const reopened=await new SocialQueue(f.dir,f.clock).load();
+ assert.equal(reopened.count,1);
+ assert.equal(Object.hasOwn(JSON.parse(await fs.readFile(reopened.file,"utf8")),"profiles"),false);
+});
+test("unavailable AI keeps pending references; recovery sends one grouped reply",async t=>{
+ const f=await fixture(t);
+ const chat=id(1),user=id(2);
+ await f.queue.setSince(f.clock());
+ const messages=[3,4].map((n,i)=>({uuid:id(n),sender_uuid:user,body:i?"me conta mais":"opa",sent_at:new Date(f.clock()).toISOString()}));
+ for(const m of messages)await f.queue.enqueue({chat,user,id:m.uuid,at:f.clock(),mode:"chat"});
+ const sent=[];let isReady=false;
+ const client={getDirectChats:async()=>[{uuid:chat,last_message_at:new Date(f.clock()).toISOString()}],listMessages:async()=>({items:messages}),sendMessage:async(...args)=>sent.push(args)};
+ const ai={ask:async input=>isReady?{status:"ok",text:"Opa! Bora conversar.",source:"local"}:{status:"unavailable"}};
+ const worker=createQueueWorker({queue:f.queue,client,ai,state:f.state,clock:f.clock});
+ await worker.tick();
+ assert.equal(f.queue.count,2);
+ assert.equal(sent.length,0);
+ isReady=true;
+ await worker.tick();
+ assert.equal(f.queue.count,0);
+ assert.equal(sent.length,1);
+ assert.equal(sent[0][2].replyToUuid,id(4));
+ await worker.tick();
+ assert.equal(sent.length,1);
+});

@@ -1,0 +1,25 @@
+.env
+.env.*
+!.env.example
+.docker-build/
+ia-model/runtime/
+chat-bot-test/.env
+chat-bot-test/.env.*
+!chat-bot-test/.env.example
+!chat-bot-test/.env.fallback.example
+
+# Local runtime, dependencies and generated artifacts
+node_modules/
+__pycache__/
+*.py[cod]
+.venv/
+.vision-venv/
+state/
+*.log
+*.sqlite
+*.sqlite3
+*.db
+*.pem
+*.key
+.DS_Store
+compose.override.yaml
