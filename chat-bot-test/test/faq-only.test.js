@@ -19,7 +19,7 @@ test('unknown command returns safe instruction, no model call',async()=>{
 });
 test('canonical lookup and catalog are available without NVIDIA',async()=>{
  assert.match((await lookup('o que é ita?')).text,/plataforma de comunidades/);
- assert.match((await lookup('lista')).text,/110 perguntas/);
+ assert.match((await lookup('lista')).text,new RegExp(require('../../ia-model/knowledge.json').faq.length+' perguntas oficiais'));
  assert.equal((await lookup('o que é ita?')).candidates,undefined);
 });
 test('up to three distinct keys, failover on service failure, no free generated response',async()=>{

@@ -11,7 +11,7 @@ class QualityTests(unittest.TestCase):
     def test_faq_category_listing(self):
         result=worker.run({"mode":"faq","text":"lista"})
         self.assertEqual(result["source"],"faq")
-        self.assertIn("110 perguntas",result["text"])
+        self.assertIn("{} perguntas oficiais".format(len(worker.DATA["faq"])),result["text"])
         self.assertIn("/faq",result["text"])
         self.assertEqual(sum(line.startswith("• ") for line in result["text"].splitlines()),21)
         self.assertIn("Perfil e conta (7)",result["text"])

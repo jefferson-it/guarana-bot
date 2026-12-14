@@ -13,6 +13,6 @@
     "test:all": "bash test-all.sh"
   },
   "dependencies": {
-    "sdk-ita": "file:../../../sdk-ita"
+    "sdk-ita": "0.3.0"
   }
 }

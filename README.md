@@ -5,20 +5,20 @@ O modo ativo oferece atendimento privado, FAQ oficial, correio, sugestões e ped
 ## Requisitos
 
 - Git, Docker Engine e Docker Compose v2.
-- SDK ITA compatível (a cópia local utilizada no desenvolvimento declara 0.3.0).
+- Acesso ao registro público npm durante o build (sdk-ita fixado em 0.3.0 no manifesto e lockfile).
 - Conta e token do bot no ambiente ITA de destino.
 
 ## Instalação
 
-Clone este repositório e o SDK oficial em pastas adjacentes. O SDK precisa conter as alterações compatíveis com o executor FAQ; não use uma revisão antiga sem validar os testes.
+Clone apenas este repositório. O Docker instala o SDK oficial diretamente do npm usando npm ci e o lockfile versionado; nenhuma cópia local do SDK é necessária.
 
 ```bash
-git clone https://github.com/jefferson-it/sdk-ita.git
+git clone https://github.com/jefferson-it/guarana-bot.git
 cd guarana-bot
 ./prepare-docker.sh
 ```
 
-Se o SDK estiver em outro local, use `GUARANA_SDK_DIR=/caminho/sdk-ita ./prepare-docker.sh`. O script prepara o contexto Docker e cria os arquivos de ambiente ausentes a partir dos exemplos, sem iniciar serviços. Configure `chat-bot-test/.env` para o ambiente escolhido.
+O script cria os arquivos de ambiente ausentes a partir dos exemplos, sem iniciar serviços. Configure `chat-bot-test/.env` para o ambiente escolhido.
 
 ## Build e testes offline
 
@@ -37,7 +37,7 @@ docker compose -f compose.yaml ps
 docker compose -f compose.yaml logs -f bot
 ```
 
-Atualização: após atualizar o código e o SDK compatível, execute novamente a preparação, o build e os testes; só então recrie o serviço. O arquivo explícito `-f compose.yaml` evita carregar o override de desenvolvimento.
+Atualização: após atualizar o código (incluindo manifesto e lockfile quando houver nova versão do SDK), execute novamente a preparação, o build e os testes; só então recrie o serviço. O arquivo explícito `-f compose.yaml` evita carregar o override de desenvolvimento.
 
 ## Arquitetura e escopo
 

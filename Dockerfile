@@ -1,17 +1,15 @@
 # syntax=docker/dockerfile:1
 FROM node:24-bookworm-slim AS node
-WORKDIR /opt/sdk-ita
-COPY .docker-build/sdk/package.json .docker-build/sdk/package-lock.json ./
-RUN npm ci --ignore-scripts --omit=optional --no-audit --no-fund
-COPY .docker-build/sdk/index.js .docker-build/sdk/index.d.ts ./
+WORKDIR /opt/guarana-deps
+COPY chat-bot-test/package.json chat-bot-test/package-lock.json ./
+RUN npm ci --ignore-scripts --omit=optional --no-audit --no-fund \
+ && node -e 'const {Client}=require("sdk-ita"); const client=new Client({apiKey:"ita_bot_"+"a".repeat(64)}); for (const [name,method] of [["lookupSupport",client.lookupSupport],["setChatStatus",client.setChatStatus],["commentDrafts.claim",client.official?.commentDrafts?.claim],["commentDrafts.finish",client.official?.commentDrafts?.finish]]) if (typeof method !== "function") throw new Error("SDK missing "+name)'
 
 FROM python:3.14-slim-bookworm AS common
 ENV PYTHONDONTWRITEBYTECODE=1 PYTHONUNBUFFERED=1 PATH=/usr/local/bin:/usr/bin:/bin HOME=/tmp
 COPY --from=node /usr/local/bin/node /usr/local/bin/node
-COPY --from=node /opt/sdk-ita /opt/sdk-ita
-RUN mkdir -p /app \
- && mkdir -p /app/chat-bot-test/node_modules /app/ia-model /state \
- && ln -s /opt/sdk-ita /app/chat-bot-test/node_modules/sdk-ita \
+COPY --from=node /opt/guarana-deps/node_modules /app/chat-bot-test/node_modules
+RUN mkdir -p /app/ia-model /state \
  && chown 1001:1001 /state
 WORKDIR /app/chat-bot-test
 COPY chat-bot-test/*.js chat-bot-test/*.py chat-bot-test/package.json chat-bot-test/start.sh ./

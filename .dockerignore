@@ -1,15 +1,10 @@
 **
 !Dockerfile
-!.docker-build/
-!.docker-build/sdk/
-!.docker-build/sdk/package.json
-!.docker-build/sdk/package-lock.json
-!.docker-build/sdk/index.js
-!.docker-build/sdk/index.d.ts
 !chat-bot-test/
 !chat-bot-test/*.js
 !chat-bot-test/*.py
 !chat-bot-test/package.json
+!chat-bot-test/package-lock.json
 !chat-bot-test/start.sh
 !chat-bot-test/vision-requirements.lock
 !chat-bot-test/models/

@@ -92,7 +92,7 @@ O roteamento híbrido está no chatbot CLI; o adaptador LocalAI continua sendo u
 
 ## Base de conhecimento
 
-`knowledge.json` é um snapshot local do catálogo de 110 perguntas em 21 categorias, incluindo os três idiomas; a busca atual é trilíngue. Fontes:
+`knowledge.json` é um snapshot local do catálogo de perguntas oficiais organizadas em categorias, incluindo os três idiomas; a busca atual é trilíngue. Fontes:
 
 - [FAQ oficial](../../../ita-app/backend/api/bots/official_faq.json).
 - [Changelog ITA 4.0](../../../ita-app/docs/releases/4.0.0.md).
