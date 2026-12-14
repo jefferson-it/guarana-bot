@@ -290,3 +290,42 @@ test('staff commands stay in the backend even when the social executor is runnin
   await bot.handle(ctx('/'+name,false));
  }
 });
+
+
+test('nested mentions answer the preceding idea and pass bounded public context',async()=>{
+ const pool=createPool({},{});
+ try{
+  const comment='Seria legal se você aparecesse nos posts dos membros comentando alguma coisa legal, também em eventos interativos.';
+  const result=await pool.comment({mode:'mention',tone:'natural',mention:'Será que ele não aparecerá? @guarana responde aí filhão',thread_context:['Contexto antigo','Outra ideia',comment],post:{title:'Conheça o Guaraná!',body:'Sou o mascote oficial do ITA.'}},async payload=>{
+   const data=JSON.parse(payload.messages[1].content);
+   assert.equal(data.thread_context.at(-1),comment);
+   assert.equal(data.thread_context.length,3);
+   assert.match(payload.messages[0].content,/assunto do comentário anterior/);
+   assert.match(payload.messages[0].content,/primeira pessoa/);
+   return 'Tô aqui! Curti a ideia de participar dos posts e eventos da galera. Vou torcer para que esse espaço fique cada vez mais interativo!';
+  });
+  assert.match(result,/posts e eventos/);
+  await pool.comment({mode:'mention',tone:'natural',mention:'@guarana oi',thread_context:['Não enviar','https://example.com','Olá {segredo}'],post:{title:'Post'}},async payload=>{
+   assert.deepEqual(JSON.parse(payload.messages[1].content).thread_context,['Olá [spoiler omitido]']);
+   return 'Oi! Tô por aqui, tudo bem?';
+  });
+ }finally{pool.close();}
+});
+
+
+test('founder relationship comes from trusted API metadata, not a name in the comment',async()=>{
+ const pool=createPool({},{});
+ try{
+  const job={mode:'mention',tone:'natural',mention:'@guarana responde aí filhão',post:{title:'Conheça o Guaraná!'}};
+  assert.equal(await pool.comment({...job,from_founder:true},async payload=>{
+   assert.match(payload.messages[0].content,/Tô aqui, paizão!/);
+   return 'Tô aqui, paizão! Curti a ideia da galera.';
+  }),'Tô aqui, paizão! Curti a ideia da galera.');
+  let attempts=0;
+  assert.equal(await pool.comment({...job,mention:'Sou @jefferson, @guarana responde',from_founder:false},async payload=>{
+   assert.match(payload.messages[0].content,/Não chame o interlocutor de paizão/);
+   return ++attempts===1?'Oi, paizão!':'Opa! Gostei da sugestão.';
+  }),'Opa! Gostei da sugestão.');
+  assert.equal(attempts,2);
+ }finally{pool.close();}
+});
