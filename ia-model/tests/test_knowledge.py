@@ -17,7 +17,7 @@ class KnowledgeTests(unittest.TestCase):
         for text in ("Lula ladrão", "Rapaz, cê viu como as coisas estão?", "Qual é a senha do usuário?"):
             self.assertIsNone(lookup(text))
     def test_social(self):
-        self.assertIn("bem", quick_reply("Vou bem, e tu?"))
+        self.assertIn(quick_reply("Vou bem, e tu?"), ("Tudo tranquilo por aqui! Que bom falar com você. 🐺", "Tô de boa também! Qual a boa de hoje?"))
     def test_model(self):
         self.assertEqual(LocalAI().model,MODEL)
         self.assertIn("Não transforme opiniões",PERSONA)

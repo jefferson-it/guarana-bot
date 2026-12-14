@@ -27,6 +27,10 @@ docker compose -f compose.yaml build bot
 ./test-docker.sh
 ```
 
+## Desenvolvimento com Gemini
+
+Para testes privados do desenvolvedor adulto no ITA local, configure o token do bot dev e a URL loopback em `chat-bot-test/.env`, e a chave em `chat-bot-test/.env.gemini-lab`. Execute `./start-dev.sh` e converse com o Guaraná pelo chat local. O script bloqueia a API de produção e usa estado separado. Um classificador social local compartilhado resolve cumprimentos compostos antes da busca de FAQ. Conversas sem assunto identificável recebem uma solicitação amigável de contexto; /faq mantém a consulta explícita. A NVIDIA continua responsável pela seleção do FAQ oficial; o Gemini recebe somente prompts fixos de saudações, agradecimentos, despedidas, acolhimento e entretenimento, ou o post fictício de teste descrito em gemini-dev.js, sem mensagens privadas, UUIDs ou histórico. Os outros posts mantêm a rota existente. O limite experimental é de 15 chamadas por dia por processo; não habilitar para usuários reais nem em produção. Para testar sem Gemini, use o executor normal com ambiente local.
+
 ## Produção
 
 Configure o ambiente explicitamente para a API de produção, com o token institucional e a autorização de produção exigida pelo executor. Consulte `chat-bot-test/.env.example` para as variáveis. Não compartilhe o volume de estado entre ambientes nem execute duas instâncias com a mesma identidade.
@@ -42,8 +46,15 @@ Atualização: após atualizar o código (incluindo manifesto e lockfile quando 
 ## Arquitetura e escopo
 
 - Entrada ativa: `chat-bot-test/faq-only.js` e `faq-only-worker.py`.
-- FAQ e catálogo: `ia-model/`.
+- FAQ e catálogo: `ia-model/`. O snapshot `knowledge.json` deve acompanhar `backend/api/bots/official_faq.json` do ITA (achatar os itens de cada categoria, preservando seus campos, `category` e `titles`). A busca local resolve intenções inequívocas mesmo sem NVIDIA.
 - Estado persistente: volume Docker `state`; runtime com UID/GID 1001.
 - A configuração padrão não inicia Ollama, scanner, gateway VPS ou comentários espontâneos. Não habilite `compose.vps.yaml` nem os módulos experimentais sem revisão.
 - Documentação operacional canônica: repositório ITA, `docs/funcionalidades/guarana-sdk-ia.md`.
 - As chaves NVIDIA são redundância, não contorno de cotas. Verifique as condições de uso do provedor.
+
+
+## Presença pública (opt-in)
+
+O executor padrão consulta o novo motor do backend ITA com `GUARANA_PRESENCE_ENABLED=1`. O `./start-dev.sh` já define esta variável; a chave global, as autorizações comunitárias e dos chats e o consentimento dos autores continuam desligados por padrão. Requer backend atualizado com migrations 625–627 e escopos de posts, interações, denúncias, presença, leitura e envio de chat. A API decide frequência, elegibilidade e conteúdo local; o bot envia somente IDs e revisões. Nenhum conteúdo é repassado a um provedor externo neste fluxo. Sem sanções automáticas.
+
+Nos chats públicos autorizados, `@guarana silêncio` pausa interações espontâneas por 24h. Consulte a documentação canônica do ITA para limites e critérios.

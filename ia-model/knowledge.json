@@ -25,17 +25,38 @@
           "o que significa o aplicativo ita",
           "me explique o que é o ita",
           "para que serve o ita",
-          "que aplicativo é esse ita"
+          "que aplicativo é esse ita",
+          "como funciona o ita",
+          "como o ita funciona",
+          "como funciona ita",
+          "como ita funciona",
+          "como funciona o aplicativo ita",
+          "como funciona a plataforma ita",
+          "me explica como funciona o ita",
+          "me explica como o ita funciona",
+          "o que da para fazer no ita",
+          "o que posso fazer no ita",
+          "o que tem no ita",
+          "qual a proposta do ita",
+          "me conta sobre o ita"
         ],
         [
           "qué es el ita",
           "para qué sirve ita",
-          "qué es la aplicación ita"
+          "qué es la aplicación ita",
+          "cómo funciona ita",
+          "cómo funciona el ita",
+          "qué puedo hacer en ita",
+          "cómo funciona la aplicación ita"
         ],
         [
           "what is the ita app",
           "what is the ita",
-          "what is ita used for"
+          "what is ita used for",
+          "how does ita work",
+          "how does the ita app work",
+          "what can i do on ita",
+          "how does the ita platform work"
         ]
       ],
       "category": "perfil-e-conta",
@@ -46,7 +67,6 @@
       ]
     },
     {
-      "id": "como-editar-meu-perfil",
       "q": [
         "Como editar meu perfil?",
         "¿Cómo edito mi perfil?",
@@ -57,6 +77,7 @@
         "Abre tu perfil y selecciona la opción de edición. Puedes actualizar tu nombre visible, biografía y foto. Algunas personalizaciones dependen de artículos del marketplace o de la suscripción ITA+.",
         "Open your profile and choose the edit option. You can update your display name, bio, and photo. Some customizations require marketplace items or an ITA+ subscription."
       ],
+      "id": "como-editar-meu-perfil",
       "aliases": [
         [
           "mudar foto de perfil",
@@ -82,7 +103,6 @@
       ]
     },
     {
-      "id": "como-alterar-meu-nome-de-usuario",
       "q": [
         "Como alterar meu nome de usuário?",
         "¿Cómo cambio mi nombre de usuario?",
@@ -93,6 +113,7 @@
         "Abre Configuración > Privacidad y solicita el cambio en la sección Cambiar nombre de usuario. La solicitud está sujeta a revisión y aprobación de la administración global.",
         "Open Settings > Privacy and submit a request in the Change username section. Requests are subject to review and approval by global administrators."
       ],
+      "id": "como-alterar-meu-nome-de-usuario",
       "aliases": [
         [
           "trocar username",
@@ -115,7 +136,6 @@
       ]
     },
     {
-      "id": "como-excluir-minha-conta",
       "q": [
         "Como excluir minha conta?",
         "¿Cómo elimino mi cuenta?",
@@ -126,6 +146,7 @@
         "Abre Configuración > Privacidad avanzada > Eliminar cuenta y confirma por correo. Para cuentas con registro completo, la confirmación inicia 30 días de desactivación, durante los cuales puedes cancelar la solicitud mediante confirmación por correo. Después comienza la eliminación o anonimización aplicable, salvo los registros que deban conservarse. Consulta la Política de privacidad.",
         "Open Settings > Advanced privacy > Delete account and confirm by email. For fully registered accounts, confirmation begins a 30-day deactivation period during which you can cancel the request by email confirmation. Applicable deletion or anonymization then begins, except for records that must be preserved. See the Privacy Policy."
       ],
+      "id": "como-excluir-minha-conta",
       "aliases": [
         [
           "apagar minha conta",
@@ -150,7 +171,6 @@
       ]
     },
     {
-      "id": "o-que-e-o-ita-plus",
       "q": [
         "O que é o ITA+?",
         "¿Qué es ITA+?",
@@ -161,6 +181,7 @@
         "ITA+ es el plan premium mensual de ITA. Mientras esté activo, incluye:\n• Identidad dorada animada en el nombre y color correspondiente en el @usuario, con emblema ITA+ en el perfil, publicaciones, comentarios y chats.\n• Personalización del nombre con colores fijos, animados o degradados, fuentes y efectos especiales.\n• Colores personalizados y degradados lineales o radiales en las placas de nombre, sin pagar el desbloqueo adicional durante la suscripción.\n• Acceso temporal a cosméticos seleccionados del marketplace, como marcos, burbujas de chat y placas identificadas como ITA+.\n\nCada contratación dura un mes, con pago en Rubíes o Pix y renovación manual. El Pix confirmado puede incluir Rubíes de regalo según la oferta vigente. Al vencer, terminan las ventajas temporales, pero conservas los artículos comprados o regalados. No concede cargos, insignias de verificación ni permisos de moderación.",
         "ITA+ is ITA’s monthly premium plan. While active, it includes:\n• Animated golden identity for your display name and matching color for your @username, with an ITA+ emblem in profiles, posts, comments and chats.\n• Name customization with solid, animated or gradient colors, special fonts and effects.\n• Custom colors and linear or radial gradients for nameplates, without paying an additional unlock fee while subscribed.\n• Temporary access to selected marketplace cosmetics, such as frames, chat bubbles and nameplates marked ITA+.\n\nEach purchase lasts one month, payable in Rubies or via Pix, with manual renewal. Confirmed Pix payments may include bonus Rubies under the current offer. Temporary benefits end when the plan expires, but purchased or gifted items remain yours. It grants no roles, verification badges or moderation permissions."
       ],
+      "id": "o-que-e-o-ita-plus",
       "aliases": [
         [
           "ita+",
@@ -184,7 +205,6 @@
       ]
     },
     {
-      "id": "posso-alterar-o-layout-do-meu-perfil",
       "q": [
         "Posso alterar o layout do meu perfil?",
         "¿Puedo cambiar el diseño de mi perfil?",
@@ -195,11 +215,7 @@
         "En la edición del perfil, busca las opciones de diseño y apariencia. Puedes elegir entre las presentaciones disponibles y configurar perfiles globales y comunitarios por separado. Algunas personalizaciones dependen de la cuenta o artículos adquiridos.",
         "In profile editing, look for layout and appearance options. Choose among available presentations and configure global and community profiles separately. Some customizations depend on your account or acquired items."
       ],
-      "aliases": [
-        [],
-        [],
-        []
-      ],
+      "id": "posso-alterar-o-layout-do-meu-perfil",
       "category": "perfil-e-conta",
       "titles": [
         "Perfil e conta",
@@ -208,7 +224,6 @@
       ]
     },
     {
-      "id": "o-que-e-o-entre-nos",
       "q": [
         "O que é o Entre Nós?",
         "¿Qué es Entre Nós?",
@@ -219,10 +234,51 @@
         "Es un espacio de interacción entre personas vinculadas por una relación confirmada, con recursos privados según disponibilidad, como cartas e interacciones de cariño. El vínculo debe aceptarse cuando involucra otra cuenta. Revisa la visibilidad de la relación en el perfil. El vínculo y las cartas de pareja requieren dos cuentas con edad declarada de 18 años o más.",
         "It is an interaction space for people linked through a confirmed relationship, with private features as available, such as letters and affectionate interactions. A link involving another account requires acceptance. Review relationship visibility in your profile. Relationship links and couple letters require both accounts to have a declared age of 18 or older."
       ],
+      "id": "o-que-e-o-entre-nos",
+      "category": "perfil-e-conta",
+      "titles": [
+        "Perfil e conta",
+        "Perfil y cuenta",
+        "Profile and account"
+      ]
+    },
+    {
+      "id": "como-usar-o-seletor-universal-de-cores",
+      "q": [
+        "Como usar o seletor universal de cores?",
+        "¿Cómo uso el selector universal de colores?",
+        "How do I use the universal color picker?"
+      ],
+      "a": [
+        "Em Configurações > Experiência e aparência > Modelo do seletor de cores, escolha um dos quatro modelos: Quadrado (matiz e área de saturação e brilho), Triangular (anel cromático e triângulo de tons), Clássico (cores prontas e controles de matiz, saturação e brilho) ou Avançado (ajustes numéricos RGB e HSV).\n\nVocê também pode digitar, copiar ou colar o código HEX e conferir a prévia de contraste. Toque em Aplicar para confirmar ou Cancelar para descartar a edição. O modelo escolhido será usado em todos os seletores de cores livres, com layout adaptado ao computador e ao celular. Para trocar de modelo, volte às configurações. Campos com cores restritas continuam respeitando a paleta autorizada.\n\nO seletor básico é gratuito. Restrições de cores e desbloqueios de personalização continuam valendo em cada recurso.",
+        "En Configuración > Experiencia y apariencia > Modelo del selector de colores, elige uno de los cuatro modelos: Cuadrado (matiz y área de saturación y brillo), Triangular (anillo cromático y triángulo de tonos), Clásico (colores predefinidos y controles de matiz, saturación y brillo) o Avanzado (ajustes numéricos RGB y HSV).\n\nTambién puedes escribir, copiar o pegar el código HEX y consultar la vista previa de contraste. Pulsa Aplicar para confirmar o Cancelar para descartar la edición. El modelo elegido se usa en todos los selectores de colores libres, con un diseño adaptado a computadoras y teléfonos. Para cambiar de modelo, vuelve a la configuración. Los campos con colores restringidos siguen respetando la paleta autorizada.\n\nEl selector básico es gratuito. Las restricciones de colores y los desbloqueos de personalización siguen vigentes en cada función.",
+        "In Settings > Experience and appearance > Color picker model, choose one of four models: Square (hue and a saturation/brightness area), Triangle (color wheel and shade triangle), Classic (preset colors and hue, saturation and brightness controls), or Advanced (numeric RGB and HSV adjustments).\n\nYou can also enter, copy or paste a HEX code and check the contrast preview. Select Apply to confirm or Cancel to discard the edit. Your chosen model is used in all unrestricted color pickers, with layouts adapted to desktop and mobile. To switch models, return to Settings. Restricted color fields continue to use their authorized palette.\n\nThe basic picker is free. Existing color restrictions and customization unlocks still apply to each feature."
+      ],
       "aliases": [
-        [],
-        [],
-        []
+        [
+          "seletor de cores",
+          "mudar cor",
+          "cor personalizada",
+          "modelo quadrado",
+          "modelo triangular",
+          "codigo hex",
+          "rgb hsv"
+        ],
+        [
+          "selector de colores",
+          "cambiar color",
+          "color personalizado",
+          "modelo triangular",
+          "código hex"
+        ],
+        [
+          "color picker",
+          "colour picker",
+          "custom color",
+          "triangle picker",
+          "hex code",
+          "rgb hsv"
+        ]
       ],
       "category": "perfil-e-conta",
       "titles": [
@@ -232,17 +288,98 @@
       ]
     },
     {
-      "id": "como-criar-uma-comunidade",
+      "id": "como-misturar-cores-no-ita",
+      "q": [
+        "Como misturar cores no ITA?",
+        "¿Cómo mezclo colores en ITA?",
+        "How do I mix colors in ITA?"
+      ],
+      "a": [
+        "Abra o seletor de cores e escolha Misturar cores. Selecione as cores A e B e ajuste a proporção para obter uma nova cor sólida. Por exemplo, vermelho #FF0000 e azul #0000FF, na proporção de 50% para cada, produzem #800080.\n\nUse o resultado, copie seu HEX ou salve-o em Minhas cores. A mistura é digital, não uma simulação de pigmentos, e não cria um gradiente automaticamente.",
+        "Abre el selector y elige Mezclar colores. Selecciona los colores A y B y ajusta la proporción para obtener un nuevo color sólido. Por ejemplo, rojo #FF0000 y azul #0000FF al 50% cada uno producen #800080.\n\nUsa el resultado, copia su HEX o guárdalo en Mis colores. La mezcla es digital, no una simulación de pigmentos, y no crea un degradado automáticamente.",
+        "Open the picker and select Mix colors. Choose colors A and B and adjust their proportions to produce a new solid color. For example, red #FF0000 and blue #0000FF at 50% each produce #800080.\n\nUse the result, copy its HEX code or save it in My colors. This is digital mixing, not a pigment simulation, and it does not automatically create a gradient."
+      ],
+      "aliases": [
+        [
+          "mistura de cores",
+          "misturador de cores",
+          "combinar cores",
+          "misturar vermelho e azul"
+        ],
+        [
+          "mezcla de colores",
+          "mezclador de colores",
+          "combinar colores"
+        ],
+        [
+          "color mixer",
+          "colour mixing",
+          "mix two colors",
+          "blend colors"
+        ]
+      ],
+      "category": "perfil-e-conta",
+      "titles": [
+        "Perfil e conta",
+        "Perfil y cuenta",
+        "Profile and account"
+      ]
+    },
+    {
+      "id": "como-salvar-minhas-cores-e-ver-o-historico",
+      "q": [
+        "Como salvar minhas cores e ver o histórico?",
+        "¿Cómo guardo mis colores y consulto el historial?",
+        "How do I save my colors and view color history?"
+      ],
+      "a": [
+        "No seletor, escolha uma cor e use Salvar cor em Minhas cores. Você pode dar um nome opcional, organizar, remover e reutilizar até 50 cores favoritas. Elas pertencem à sua conta e são sincronizadas entre dispositivos quando há conexão.\n\nRecentes guarda até 20 cores confirmadas pelo botão Aplicar do seletor, sem registrar cada movimento do dedo ou mouse. O histórico é local e separado por conta; use Limpar para apagá-lo. Remover uma favorita ou limpar o histórico não altera publicações nem personalizações existentes.",
+        "En el selector, elige un color y usa Guardar color en Mis colores. Puedes asignar un nombre opcional, organizar, eliminar y reutilizar hasta 50 colores favoritos. Pertenecen a tu cuenta y se sincronizan entre dispositivos cuando hay conexión.\n\nRecientes guarda hasta 20 colores confirmados con Aplicar en el selector, sin registrar cada movimiento del dedo o ratón. El historial es local y está separado por cuenta; usa Limpiar para borrarlo. Eliminar un favorito o limpiar el historial no modifica publicaciones ni personalizaciones existentes.",
+        "In the picker, choose a color and select Save color in My colors. You can optionally name, organize, remove and reuse up to 50 favorite colors. They belong to your account and sync across devices when connected.\n\nRecent stores up to 20 colors confirmed with Apply in the picker, without recording every touch or mouse movement. History is local and separated by account; select Clear to erase it. Removing a favorite or clearing history does not change existing posts or customizations."
+      ],
+      "aliases": [
+        [
+          "paletas pessoais",
+          "minhas cores",
+          "cores favoritas",
+          "cores recentes",
+          "historico de cores",
+          "limpar historico de cores"
+        ],
+        [
+          "paletas personales",
+          "mis colores",
+          "colores favoritos",
+          "colores recientes",
+          "historial de colores"
+        ],
+        [
+          "personal palettes",
+          "my colors",
+          "favorite colors",
+          "recent colors",
+          "color history"
+        ]
+      ],
+      "category": "perfil-e-conta",
+      "titles": [
+        "Perfil e conta",
+        "Perfil y cuenta",
+        "Profile and account"
+      ]
+    },
+    {
       "q": [
         "Como criar uma comunidade?",
         "¿Cómo creo una comunidad?",
         "How do I create a community?"
       ],
       "a": [
-        "Abra Minhas comunidades > Criar comunidade. Informe nome, slug (endereço único), descrição, categoria, visibilidade e classificação (Livre, 10, 12, 14, 16 ou 18). Configure as imagens e confirme. Você se torna agente e criador histórico. Pode ocupar até 3 cargos de agente e 5 posições de agente/líder somadas; precisa ter vaga nos dois limites.",
-        "Abre Mis comunidades > Crear comunidad. Introduce nombre, slug (dirección única), descripción, categoría, visibilidad y clasificación (Libre, 10, 12, 14, 16 o 18). Configura las imágenes y confirma. Serás agente y creador histórico. Puedes ocupar hasta 3 cargos de agente y 5 posiciones de agente/líder en total; necesitas espacio en ambos límites.",
-        "Open My communities > Create community. Enter its name, slug (unique address), description, category, visibility and age rating (All ages, 10, 12, 14, 16 or 18). Set its images and confirm. You become its agent and historical creator. You can hold up to 3 agent roles and 5 combined agent/leader positions; both limits must have room."
+        "Abra Minhas comunidades > Criar comunidade. Informe nome, slug (endereço único), descrição, categoria, e visibilidade. Configure as imagens e confirme. Você se torna agente e criador histórico. Pode ocupar até 3 cargos de agente e 5 posições de agente/líder somadas; precisa ter vaga nos dois limites.",
+        "Abre Mis comunidades > Crear comunidad. Introduce nombre, slug (dirección única), descripción, categoría, y visibilidad. Configura las imágenes y confirma. Serás agente y creador histórico. Puedes ocupar hasta 3 cargos de agente y 5 posiciones de agente/líder en total; necesitas espacio en ambos límites.",
+        "Open My communities > Create community. Enter its name, slug (unique address), description, category, and visibility. Set its images and confirm. You become its agent and historical creator. You can hold up to 3 agent roles and 5 combined agent/leader positions; both limits must have room."
       ],
+      "id": "como-criar-uma-comunidade",
       "aliases": [
         [
           "criar comunidade",
@@ -268,7 +405,6 @@
       ]
     },
     {
-      "id": "como-entrar-sair-ou-convidar-pessoas",
       "q": [
         "Como entrar, sair ou convidar pessoas?",
         "¿Cómo me uno, salgo o invito personas?",
@@ -279,11 +415,7 @@
         "Busca la comunidad o encuéntrala en Descubrir. Las públicas permiten entrada inmediata; las privadas requieren acceso autorizado, aprobación o invitación válida. Las +18 son privadas y requieren edad suficiente. Las invitaciones pueden caducar, tener límite de usos o revocarse. Para salir, usa el menú de Mis comunidades; los agentes deben transferir la titularidad antes. Gestiona hasta cinco favoritas.",
         "Find the community in Search or Discover. Public communities allow immediate entry; private ones require authorized access, approval or a valid invite. 18+ communities are private and age-restricted. Invites may expire, have usage limits or be revoked. To leave, use the My communities menu; agents must transfer ownership first. Manage up to five favorites."
       ],
-      "aliases": [
-        [],
-        [],
-        []
-      ],
+      "id": "como-entrar-sair-ou-convidar-pessoas",
       "category": "comunidades",
       "titles": [
         "Comunidades",
@@ -292,17 +424,17 @@
       ]
     },
     {
-      "id": "como-gerenciar-minha-comunidade",
       "q": [
         "Como gerenciar minha comunidade?",
         "¿Cómo administro mi comunidad?",
         "How do I manage my community?"
       ],
       "a": [
-        "Abra o menu da comunidade > Moderação/Administração. Informações e diretrizes: descrição, boas-vindas e regras. Identidade visual: ícone, banner e cores. Navegação: abas e página inicial. Tipos de postagem: formatos e permissões. Membros e equipe: convites, cargos e títulos. Publicações e conversas: categorias, destaques e moderação. Histórico: ações administrativas. Mudanças de slug e classificação exigem aprovação global. As regras locais complementam as Diretrizes Globais.",
-        "Abre el menú de la comunidad > Moderación/Administración. Información y directrices: descripción, bienvenida y reglas. Identidad visual: icono, banner y colores. Navegación: pestañas e inicio. Tipos de publicaciones: formatos y permisos. Miembros y equipo: invitaciones, cargos y títulos. Publicaciones y chats: categorías, destacados y moderación. Historial: acciones administrativas. Los cambios de slug y clasificación requieren aprobación global. Las reglas locales complementan las Directrices Globales.",
-        "Open the community menu > Moderation/Administration. Information and guidelines: description, welcome and rules. Branding: icon, banner and colors. Navigation: tabs and homepage. Post types: formats and permissions. Members and team: invitations, roles and titles. Posts and chats: categories, features and moderation. History: administrative actions. Slug and age-rating changes require global approval. Local rules supplement the Global Guidelines."
+        "Abra o menu da comunidade > Moderação/Administração. Informações e diretrizes: descrição, boas-vindas e regras. Identidade visual: ícone, banner e cores. Navegação: abas e página inicial. Tipos de postagem: formatos e permissões. Membros e equipe: convites, cargos e títulos. Publicações e conversas: categorias, destaques e moderação. Histórico: ações administrativas. Mudanças de slug exigem aprovação global. Todas as comunidades seguem as mesmas regras globais de conteúdo. As regras locais complementam as Diretrizes Globais.",
+        "Abre el menú de la comunidad > Moderación/Administración. Información y directrices: descripción, bienvenida y reglas. Identidad visual: icono, banner y colores. Navegación: pestañas e inicio. Tipos de publicaciones: formatos y permisos. Miembros y equipo: invitaciones, cargos y títulos. Publicaciones y chats: categorías, destacados y moderación. Historial: acciones administrativas. Los cambios de slug requieren aprobación global. Todas las comunidades siguen las mismas reglas globales de contenido. Las reglas locales complementan las Directrices Globales.",
+        "Open the community menu > Moderation/Administration. Information and guidelines: description, welcome and rules. Branding: icon, banner and colors. Navigation: tabs and homepage. Post types: formats and permissions. Members and team: invitations, roles and titles. Posts and chats: categories, features and moderation. History: administrative actions. Slug changes require global approval. All communities follow the same global content rules. Local rules supplement the Global Guidelines."
       ],
+      "id": "como-gerenciar-minha-comunidade",
       "aliases": [
         [
           "administrar comunidade",
@@ -324,7 +456,6 @@
       ]
     },
     {
-      "id": "quem-pode-publicar-ou-criar-chats-publicos",
       "q": [
         "Quem pode publicar ou criar chats públicos?",
         "¿Quién puede publicar o crear chats públicos?",
@@ -335,11 +466,7 @@
         "En Administración > Tipos de publicaciones, agentes y líderes definen por separado la disponibilidad y los permisos de notas, blogs, blogs de páginas, fotos, wikis, quizzes y preguntas. Los personajes dependen del modo RPG y tienen permisos propios. Un formato desactivado no puede publicarse ni por el staff. Los chats públicos tienen su propia regla; los grupos privados no siguen esa restricción.",
         "In Administration > Post types, agents and leaders separately set availability and permissions for notes, blogs, paged blogs, photos, wikis, quizzes and questions. Characters depend on RPG mode and have their own permissions. A disabled format cannot be posted even by staff. Public chat creation has its own rule; private groups are not subject to it."
       ],
-      "aliases": [
-        [],
-        [],
-        []
-      ],
+      "id": "quem-pode-publicar-ou-criar-chats-publicos",
       "category": "comunidades",
       "titles": [
         "Comunidades",
@@ -348,7 +475,6 @@
       ]
     },
     {
-      "id": "o-que-acontece-quando-um-membro-e-silenciado",
       "q": [
         "O que acontece quando um membro é silenciado?",
         "¿Qué pasa si se silencia a un miembro?",
@@ -359,11 +485,7 @@
         "El silencio temporal impide publicar, comentar, chatear en la comunidad y enviar mensajes directos a sus miembros. El silencio global bloquea interacciones en toda la plataforma. La gestión autorizada puede revocarlo.",
         "A temporary mute prevents posting, commenting, chatting in the community and sending direct messages to its members. A global mute blocks interactions across ITA. Authorized staff can revoke it."
       ],
-      "aliases": [
-        [],
-        [],
-        []
-      ],
+      "id": "o-que-acontece-quando-um-membro-e-silenciado",
       "category": "comunidades",
       "titles": [
         "Comunidades",
@@ -372,7 +494,6 @@
       ]
     },
     {
-      "id": "o-que-e-uma-comunidade-de-negocios-ou-empresas",
       "q": [
         "O que é uma comunidade de negócios ou empresas?",
         "¿Qué es una comunidad de negocios o empresas?",
@@ -383,11 +504,7 @@
         "Es un tipo de comunidad orientado a negocios, proyectos y organizaciones. Elige Negocios/Empresas al crearla y revisa los formatos y permisos sugeridos. No concede verificación empresarial, anuncios pagados ni servicios de venta automáticamente.",
         "It is a community type for businesses, projects and organizations. Choose Business/Company when creating a community and review its suggested formats and permissions. It does not automatically grant business verification, paid ads or selling services."
       ],
-      "aliases": [
-        [],
-        [],
-        []
-      ],
+      "id": "o-que-e-uma-comunidade-de-negocios-ou-empresas",
       "category": "comunidades",
       "titles": [
         "Comunidades",
@@ -396,7 +513,6 @@
       ]
     },
     {
-      "id": "como-remover-o-blog-de-boas-vindas-do-guarana",
       "q": [
         "Como remover o blog de boas-vindas do Guaraná?",
         "¿Cómo elimino el blog de bienvenida de Guaraná?",
@@ -407,11 +523,7 @@
         "Abre el blog oficial de bienvenida de la comunidad. Si tienes el permiso administrativo necesario, abre sus opciones y elige eliminar, indicando un motivo. La eliminación es definitiva y queda registrada en el historial administrativo.",
         "Open the community’s official welcome blog. If you have the required administrative permission, open its options and choose remove, providing a reason. Removal is permanent and recorded in administrative history."
       ],
-      "aliases": [
-        [],
-        [],
-        []
-      ],
+      "id": "como-remover-o-blog-de-boas-vindas-do-guarana",
       "category": "comunidades",
       "titles": [
         "Comunidades",
@@ -420,7 +532,6 @@
       ]
     },
     {
-      "id": "quais-sao-os-cargos-comunitarios",
       "q": [
         "Quais são os cargos comunitários?",
         "¿Cuáles son los cargos comunitarios?",
@@ -431,6 +542,7 @@
         "Agente: titular, administra la comunidad, puede quitar líderes y transferir titularidad.\nLíder: administra y modera, invita líderes, pero no puede quitarlos ni transferir al agente.\nCargo personalizado: funciones delegadas, solo con permisos seleccionados.\nMiembro: participa según las reglas.\nCreador: registro histórico de fundación, no es un cargo ni da poderes.",
         "Agent: owner, manages the community, can remove leaders and transfer ownership.\nLeader: manages and moderates, invites leaders, but cannot remove leaders or transfer the agent role.\nCustom role: delegated duties limited to selected permissions.\nMember: participates under community rules.\nCreator: historical founder, not a role and grants no authority."
       ],
+      "id": "quais-sao-os-cargos-comunitarios",
       "aliases": [
         [
           "cargos da comunidade",
@@ -452,7 +564,6 @@
       ]
     },
     {
-      "id": "como-criar-e-atribuir-cargos-personalizados",
       "q": [
         "Como criar e atribuir cargos personalizados?",
         "¿Cómo creo y asigno cargos personalizados?",
@@ -463,11 +574,7 @@
         "En Moderación > Administración > Cargos personalizados, define nombre, descripción, color y permisos; guarda e invita miembros. La invitación debe aceptarse en notificaciones y caduca en 7 días. Hasta 12 cargos activos por comunidad. Agentes/líderes pueden editar, eliminar, cancelar invitaciones o retirar cargos; un líder no puede acumular un cargo personalizado. Sin permisos, solo identifica.",
         "In Moderation > Administration > Custom roles, set a name, description, color and permissions; save and invite members. Invites must be accepted in notifications and expire after 7 days. Up to 12 active roles per community. Agents/leaders can edit, delete, cancel invitations or remove roles; leaders cannot also hold custom roles. With no permissions, a role is only a label."
       ],
-      "aliases": [
-        [],
-        [],
-        []
-      ],
+      "id": "como-criar-e-atribuir-cargos-personalizados",
       "category": "cargos-e-permissoes",
       "titles": [
         "Cargos e permissões",
@@ -476,7 +583,6 @@
       ]
     },
     {
-      "id": "quais-permissoes-podem-ser-delegadas",
       "q": [
         "Quais permissões podem ser delegadas?",
         "¿Qué permisos pueden delegarse?",
@@ -487,11 +593,7 @@
         "Miembros: consultar, gestionar títulos, advertir, banear/desbanear y silenciar/revocar.\nPosts: deshabilitar/habilitar, añadir/quitar/ordenar destacados, fijar/desfijar, notificar y advertir autores.\nChats: deshabilitar/habilitar, destacar/quitar destacado, notificar y advertir.\nMensajes: eliminar, consultar eliminados y advertir.\nCategorías e historial: crear/eliminar categorías, retirar posts y consultar historial.\nCada acción requiere su permiso. Los cargos personalizados no administran cargos, transfieren titularidad ni moderan agentes/líderes.",
         "Members: view, manage titles, warn, ban/unban and mute/unmute.\nPosts: disable/enable, add/remove/reorder features, pin/unpin, notify and warn authors.\nChats: disable/enable, feature/unfeature, notify and warn.\nMessages: remove, view removed messages and warn.\nCategories and history: create/delete categories, remove posts from categories and view history.\nEach action requires its own permission. Custom roles cannot manage roles, transfer ownership or moderate agents/leaders."
       ],
-      "aliases": [
-        [],
-        [],
-        []
-      ],
+      "id": "quais-permissoes-podem-ser-delegadas",
       "category": "cargos-e-permissoes",
       "titles": [
         "Cargos e permissões",
@@ -500,7 +602,6 @@
       ]
     },
     {
-      "id": "como-convidar-lideres-e-transferir-titularidade",
       "q": [
         "Como convidar líderes e transferir titularidade?",
         "¿Cómo invito líderes y transfiero titularidad?",
@@ -511,6 +612,7 @@
         "Agentes y líderes invitan a miembros elegibles; se requiere aceptación. El agente actual puede transferir titularidad a un líder de la misma comunidad con espacio en el límite de agentes. Al aceptar, el destinatario pasa a agente y el anterior a líder.",
         "Agents and leaders invite eligible members to leadership; acceptance is required. The current agent can transfer ownership to a leader in the same community with room under the agent limit. Upon acceptance, the recipient becomes agent and the former agent becomes leader."
       ],
+      "id": "como-convidar-lideres-e-transferir-titularidade",
       "aliases": [
         [
           "transferir minha comunidade",
@@ -531,7 +633,6 @@
       ]
     },
     {
-      "id": "quais-sao-os-cargos-globais-do-ita",
       "q": [
         "Quais são os cargos globais do ITA?",
         "¿Cuáles son los cargos globales de ITA?",
@@ -542,6 +643,7 @@
         "Master: titularidad máxima y única. Admin: administración global. Dev: administración global y desarrollo. Moderador: moderación global limitada (advertencias, silencios, moderación de publicaciones y grupos), sin poder de banear globalmente ni administrar insignias. Usuario: sin cargo global. Los cargos globales y comunitarios son independientes; Admin, Dev y Voluntario requieren invitación aceptada.",
         "Master: unique highest ownership role. Admin: global administration. Dev: global administration and development. Moderator: limited global moderation (warnings, mutes, moderation of posts and groups), without authority to globally ban or manage badges. User: no global role. Global and community roles are independent; Admin, Dev and Volunteer require an accepted invitation."
       ],
+      "id": "quais-sao-os-cargos-globais-do-ita",
       "aliases": [
         [
           "cargos globais",
@@ -562,7 +664,6 @@
       ]
     },
     {
-      "id": "qual-a-diferenca-entre-titulo-pseudotitulo-titulo-especial-selo-e-cargo",
       "q": [
         "Qual a diferença entre título, pseudotítulo, título especial, selo e cargo?",
         "¿Cuál es la diferencia entre título, pseudotítulo, título especial, insignia y cargo?",
@@ -573,11 +674,7 @@
         "Título/etiqueta: identificación visual sin poderes. Pseudotítulo: identificación automática de creador, agente, líder o cargo personalizado. Título especial: reconocimiento global junto al avatar. Insignia: icono concedido por la administración, con significado propio. Cargo: responsabilidades y permisos, no una condecoración.",
         "Title/tag: visual label without permissions. Pseudo-title: automatic identification of creator, agent, leader or custom role. Special title: global recognition next to the avatar. Badge: icon granted by administrators with its own meaning. Role: responsibilities and permissions, not an award."
       ],
-      "aliases": [
-        [],
-        [],
-        []
-      ],
+      "id": "qual-a-diferenca-entre-titulo-pseudotitulo-titulo-especial-selo-e-cargo",
       "category": "titulos-tags-e-selos",
       "titles": [
         "Títulos, tags e selos",
@@ -586,7 +683,6 @@
       ]
     },
     {
-      "id": "como-receber-e-reorganizar-titulos",
       "q": [
         "Como receber e reorganizar títulos?",
         "¿Cómo recibo y reorganizo títulos?",
@@ -597,11 +693,7 @@
         "La gestión autorizada concede hasta 12 títulos normales por comunidad. El equipo global puede conceder hasta 12 etiquetas globales, visibles solo en el perfil global. Los pseudotítulos y títulos especiales no cuentan. En Editar perfil > Reorganizar títulos y etiquetas, arrastra para cambiar el orden en el perfil correspondiente.",
         "Authorized staff grant up to 12 ordinary titles per community. Global staff may grant up to 12 global tags, visible only on the global profile. Pseudo-titles and special titles do not count. In Edit profile > Reorder titles and tags, drag to reorder the corresponding global or community profile."
       ],
-      "aliases": [
-        [],
-        [],
-        []
-      ],
+      "id": "como-receber-e-reorganizar-titulos",
       "category": "titulos-tags-e-selos",
       "titles": [
         "Títulos, tags e selos",
@@ -610,7 +702,6 @@
       ]
     },
     {
-      "id": "como-funcionam-os-titulos-especiais",
       "q": [
         "Como funcionam os títulos especiais?",
         "¿Cómo funcionan los títulos especiales?",
@@ -621,11 +712,7 @@
         "El equipo global autorizado concede hasta un título especial por miembro común. Puede tener color, texto o imagen; pulsa para ver la descripción. Al asumir cualquier cargo global, incluido moderador, se elimina. Dejar el cargo no lo restaura automáticamente.",
         "Authorized global staff grant up to one special title per regular member. It can have a color, text or image; tap to see its description. Taking any global role, including moderator, removes it. Leaving that role does not restore it automatically."
       ],
-      "aliases": [
-        [],
-        [],
-        []
-      ],
+      "id": "como-funcionam-os-titulos-especiais",
       "category": "titulos-tags-e-selos",
       "titles": [
         "Títulos, tags e selos",
@@ -634,7 +721,6 @@
       ]
     },
     {
-      "id": "como-funcionam-os-selos-de-verificacao",
       "q": [
         "Como funcionam os selos de verificação?",
         "¿Cómo funcionan las insignias de verificación?",
@@ -645,11 +731,7 @@
         "La administración global autorizada registra, concede y revoca insignias individualmente. Una cuenta puede tener varias; pulsa para consultar nombre y descripción. No se compran automáticamente con ITA+ ni conceden poderes de moderación.",
         "Authorized global administrators register, grant and revoke badges individually. An account can have multiple badges; tap to view the name and description. They are not automatically purchased with ITA+ and grant no moderation authority."
       ],
-      "aliases": [
-        [],
-        [],
-        []
-      ],
+      "id": "como-funcionam-os-selos-de-verificacao",
       "category": "titulos-tags-e-selos",
       "titles": [
         "Títulos, tags e selos",
@@ -658,7 +740,6 @@
       ]
     },
     {
-      "id": "quais-tipos-de-publicacao-existem",
       "q": [
         "Quais tipos de publicação existem?",
         "¿Qué tipos de publicaciones existen?",
@@ -669,11 +750,7 @@
         "Hay ocho formatos: nota, blog, blog de páginas, foto, wiki, personaje, quiz y pregunta. Las encuestas son widgets de notas o mensajes de chat, no un tipo separado. Wiki, personaje y pregunta requieren una comunidad; los personajes dependen del RPG. La disponibilidad depende de los permisos de la comunidad.",
         "There are eight formats: note, blog, paged blog, photo, wiki, character, quiz and question. Polls are note widgets or chat messages, not a separate type. Wikis, characters and questions require a community; characters depend on RPG. Availability depends on community permissions."
       ],
-      "aliases": [
-        [],
-        [],
-        []
-      ],
+      "id": "quais-tipos-de-publicacao-existem",
       "category": "publicacoes-e-conteudo",
       "titles": [
         "Publicações e conteúdo",
@@ -682,7 +759,6 @@
       ]
     },
     {
-      "id": "como-criar-uma-nota-ou-enquete",
       "q": [
         "Como criar uma nota ou enquete?",
         "¿Cómo creo una nota o encuesta?",
@@ -693,11 +769,7 @@
         "Selecciona Nota en el menú de creación, escribe una actualización breve y, si quieres, añade una encuesta o pregunta abierta. Elige el destino y publica.",
         "Choose Note in the creation menu, write a short update and optionally add a poll or open question widget. Choose a destination and publish."
       ],
-      "aliases": [
-        [],
-        [],
-        []
-      ],
+      "id": "como-criar-uma-nota-ou-enquete",
       "category": "publicacoes-e-conteudo",
       "titles": [
         "Publicações e conteúdo",
@@ -706,7 +778,6 @@
       ]
     },
     {
-      "id": "como-criar-um-blog",
       "q": [
         "Como criar um blog?",
         "¿Cómo creo un blog?",
@@ -717,6 +788,7 @@
         "Elige Blog para artículos, tutoriales o historias. Completa título, texto enriquecido, portada y resumen cuando estén disponibles. Usa galería, vista previa y borrador antes de publicar.",
         "Choose Blog for articles, tutorials or stories. Add a title, rich text body, cover and summary where available. Use the gallery, preview and draft before publishing."
       ],
+      "id": "como-criar-um-blog",
       "aliases": [
         [
           "fazer blog",
@@ -738,7 +810,6 @@
       ]
     },
     {
-      "id": "como-funciona-o-blog-de-paginas",
       "q": [
         "Como funciona o blog de páginas?",
         "¿Cómo funciona el blog de páginas?",
@@ -749,11 +820,7 @@
         "Elige Blog en el menú de creación, activa el formato de páginas en el editor y añade páginas manualmente, como un libro. Hasta 100 páginas, 5.000 caracteres por página y 15 imágenes en la galería compartida. Navega entre páginas y elige un marco único o alternado para pares e impares. Todas pertenecen a un mismo post, con comentarios y reacciones compartidos.",
         "Choose Blog in the creation menu, enable the paged layout in the editor and add pages manually, like a book. Up to 100 pages, 5,000 characters per page and 15 images in the shared gallery. Navigate pages and choose one frame or alternating odd/even frames. All pages belong to one post with shared comments and likes."
       ],
-      "aliases": [
-        [],
-        [],
-        []
-      ],
+      "id": "como-funciona-o-blog-de-paginas",
       "category": "publicacoes-e-conteudo",
       "titles": [
         "Publicações e conteúdo",
@@ -762,7 +829,6 @@
       ]
     },
     {
-      "id": "como-criar-uma-publicacao-de-fotos",
       "q": [
         "Como criar uma publicação de fotos?",
         "¿Cómo creo una publicación de fotos?",
@@ -773,11 +839,7 @@
         "Elige Foto, selecciona imágenes y añade una descripción. Varias imágenes aparecen en carrusel. Revisa la vista previa y publica.",
         "Choose Photo, select images and add a description. Multiple images appear in a carousel. Check the preview and publish."
       ],
-      "aliases": [
-        [],
-        [],
-        []
-      ],
+      "id": "como-criar-uma-publicacao-de-fotos",
       "category": "publicacoes-e-conteudo",
       "titles": [
         "Publicações e conteúdo",
@@ -786,7 +848,6 @@
       ]
     },
     {
-      "id": "como-criar-e-gerenciar-uma-wiki",
       "q": [
         "Como criar e gerenciar uma wiki?",
         "¿Cómo creo y gestiono una wiki?",
@@ -797,6 +858,7 @@
         "Elige Wiki dentro de una comunidad autorizada para crear una guía o referencia. Añade título, texto enriquecido e imágenes. Agentes/líderes pueden desactivar Wiki en Administración > Tipos de publicaciones; nadie puede crear nuevas wikis mientras esté desactivado.",
         "Choose Wiki in an authorized community to create a guide or reference. Add a title, rich text and images. Agents/leaders can disable Wiki in Administration > Post types; nobody can create new wikis while disabled."
       ],
+      "id": "como-criar-e-gerenciar-uma-wiki",
       "aliases": [
         [
           "criar wiki",
@@ -817,7 +879,6 @@
       ]
     },
     {
-      "id": "como-criar-um-personagem-ou-modelo",
       "q": [
         "Como criar um personagem ou modelo?",
         "¿Cómo creo un personaje o modelo?",
@@ -828,11 +889,7 @@
         "Elige Personaje en una comunidad. Completa la ficha o usa un modelo disponible. Crear modelos puede requerir un cargo de staff además del permiso para publicar personajes.",
         "Choose Character in a community. Fill in the sheet or use an available template. Creating templates may require a staff role in addition to character posting permission."
       ],
-      "aliases": [
-        [],
-        [],
-        []
-      ],
+      "id": "como-criar-um-personagem-ou-modelo",
       "category": "publicacoes-e-conteudo",
       "titles": [
         "Publicações e conteúdo",
@@ -841,7 +898,6 @@
       ]
     },
     {
-      "id": "como-criar-e-jogar-um-quiz",
       "q": [
         "Como criar e jogar um quiz?",
         "¿Cómo creo y juego un quiz?",
@@ -852,11 +908,7 @@
         "Crea al menos cinco preguntas con dos alternativas como mínimo y exactamente una correcta por pregunta. Abre la publicación para jugar o consultar la clasificación. Puedes repetir sin límite; cuenta el mejor intento por aciertos y menor tiempo en caso de empate.",
         "Create at least five questions with at least two choices and exactly one correct answer each. Open the post to play or view the ranking. Replay without a limit; the best attempt by correct answers counts, with shorter time as the tiebreaker."
       ],
-      "aliases": [
-        [],
-        [],
-        []
-      ],
+      "id": "como-criar-e-jogar-um-quiz",
       "category": "publicacoes-e-conteudo",
       "titles": [
         "Publicações e conteúdo",
@@ -865,7 +917,6 @@
       ]
     },
     {
-      "id": "como-editar-salvar-rascunho-e-compartilhar",
       "q": [
         "Como editar, salvar rascunho e compartilhar?",
         "¿Cómo edito, guardo un borrador y comparto?",
@@ -876,11 +927,7 @@
         "Usa el menú de creación, elige formato y destinos autorizados. Guarda como borrador para continuar después. Abre el menú del post para editar o compartir en otras comunidades donde tengas permiso. Los colaboradores respetan los permisos de la publicación.",
         "Use the creation menu, select an allowed format and destinations. Save as a draft to continue later. Open the post menu to edit or share to other communities where allowed. Collaborators follow the post’s permissions."
       ],
-      "aliases": [
-        [],
-        [],
-        []
-      ],
+      "id": "como-editar-salvar-rascunho-e-compartilhar",
       "category": "publicacoes-e-conteudo",
       "titles": [
         "Publicações e conteúdo",
@@ -889,7 +936,6 @@
       ]
     },
     {
-      "id": "como-consultar-ou-restaurar-versoes-antigas",
       "q": [
         "Como consultar ou restaurar versões antigas?",
         "¿Cómo consulto o restauro versiones antiguas?",
@@ -900,11 +946,7 @@
         "Solo el autor principal accede a Versiones en el menú del post. Consulta responsable, fecha y vista previa. Hasta 10 versiones del autor y 2 por colaborador; los borradores no cuentan. Restaurar o eliminar requiere doble confirmación. La principal no se puede eliminar; restaurar crea una nueva versión y descarta el borrador compartido tras confirmar.",
         "Only the main author can access Versions in the post menu. View who saved it, date and preview. Up to 10 author versions and 2 per collaborator; drafts do not count. Restoring or deleting requires double confirmation. The current version cannot be deleted; restoring creates a new version and discards any shared draft after confirmation."
       ],
-      "aliases": [
-        [],
-        [],
-        []
-      ],
+      "id": "como-consultar-ou-restaurar-versoes-antigas",
       "category": "publicacoes-e-conteudo",
       "titles": [
         "Publicações e conteúdo",
@@ -913,7 +955,6 @@
       ]
     },
     {
-      "id": "como-fixar-ou-destacar-uma-publicacao",
       "q": [
         "Como fixar ou destacar uma publicação?",
         "¿Cómo fijo o destaco una publicación?",
@@ -924,11 +965,7 @@
         "Agentes, líderes y cargos autorizados pueden fijar desde el menú. Hasta tres accesos aparecen en Actualizaciones al inicio de Destacados. Fijar y destacar son funciones distintas.",
         "Agents, leaders and authorized roles can pin from the post menu. Up to three shortcuts appear in Updates at the top of Featured. Pinning and featuring are separate features."
       ],
-      "aliases": [
-        [],
-        [],
-        []
-      ],
+      "id": "como-fixar-ou-destacar-uma-publicacao",
       "category": "publicacoes-e-conteudo",
       "titles": [
         "Publicações e conteúdo",
@@ -937,7 +974,6 @@
       ]
     },
     {
-      "id": "como-curtir-ou-comentar",
       "q": [
         "Como curtir ou comentar?",
         "¿Cómo doy Me gusta o comento?",
@@ -948,11 +984,7 @@
         "Usa el corazón para indicar que te gusta y los comentarios para escribir o responder.",
         "Use the heart to like and the comments area to write or reply to a comment."
       ],
-      "aliases": [
-        [],
-        [],
-        []
-      ],
+      "id": "como-curtir-ou-comentar",
       "category": "publicacoes-e-conteudo",
       "titles": [
         "Publicações e conteúdo",
@@ -961,7 +993,6 @@
       ]
     },
     {
-      "id": "como-criar-uma-publicacao-de-pergunta",
       "q": [
         "Como criar uma publicação de pergunta?",
         "¿Cómo creo una publicación de pregunta?",
@@ -972,6 +1003,7 @@
         "En una comunidad que permita Preguntas, abre el menú de creación y elige Pregunta. Escribe tu duda y añade contexto si lo necesitas. Las respuestas aparecen en la publicación; es diferente del widget de pregunta de una nota y de un quiz. Requiere una sola comunidad.",
         "In a community that allows Questions, open the creation menu and choose Question. Write your question and add context if needed. Answers appear in the post; it is different from a note’s question widget and a quiz. This format requires one community."
       ],
+      "id": "como-criar-uma-publicacao-de-pergunta",
       "aliases": [
         [
           "criar post de pergunta",
@@ -992,7 +1024,6 @@
       ]
     },
     {
-      "id": "como-responder-anonimamente-quem-pode-descobrir-minha-identidade",
       "q": [
         "Como responder anonimamente? Quem pode descobrir minha identidade?",
         "¿Cómo respondo de forma anónima? ¿Quién puede conocer mi identidad?",
@@ -1003,11 +1034,7 @@
         "Al responder una Pregunta, selecciona el anonimato antes de enviar. Tu perfil no aparece en la respuesta. Si se denuncia, un agente o líder autorizado de la comunidad y un admin, dev o master global pueden identificar al autor en el caso auditado. El denunciante y otros miembros no reciben esa identidad. Anonimato no significa impunidad.",
         "When answering a Question, select anonymity before sending. Your profile is hidden on the answer. If reported, an authorized community agent or leader and a global admin, dev or master can identify the author in the audited case. The reporter and other members do not receive that identity. Anonymity does not mean impunity."
       ],
-      "aliases": [
-        [],
-        [],
-        []
-      ],
+      "id": "como-responder-anonimamente-quem-pode-descobrir-minha-identidade",
       "category": "publicacoes-e-conteudo",
       "titles": [
         "Publicações e conteúdo",
@@ -1016,7 +1043,6 @@
       ]
     },
     {
-      "id": "como-funciona-a-avaliacao-util-ou-inutil",
       "q": [
         "Como funciona a avaliação Útil ou Inútil?",
         "¿Cómo funciona la valoración Útil o Inútil?",
@@ -1027,11 +1053,7 @@
         "En las respuestas a preguntas, puedes marcar una respuesta como útil o inútil, cambiar o retirar tu voto. La valoración ayuda a ordenar por utilidad y no sustituye una denuncia. No puedes votar por tu propia respuesta.",
         "On question answers, you can mark an answer helpful or not helpful, change or remove your vote. Votes help sort by usefulness and do not replace reporting. You cannot vote on your own answer."
       ],
-      "aliases": [
-        [],
-        [],
-        []
-      ],
+      "id": "como-funciona-a-avaliacao-util-ou-inutil",
       "category": "publicacoes-e-conteudo",
       "titles": [
         "Publicações e conteúdo",
@@ -1040,7 +1062,6 @@
       ]
     },
     {
-      "id": "como-ativar-protecao-contra-captura-de-tela-em-um-post",
       "q": [
         "Como ativar proteção contra captura de tela em um post?",
         "¿Cómo activo la protección contra capturas en una publicación?",
@@ -1051,11 +1072,7 @@
         "Si eres el autor, abre el menú de la publicación y busca la protección de captura. Su disponibilidad y efecto dependen de la plataforma. No impide fotografiar la pantalla ni copiar por otros medios.",
         "If you are the author, open the post menu and look for capture protection. Availability and effect depend on the platform. It cannot prevent someone photographing the screen or copying by other means."
       ],
-      "aliases": [
-        [],
-        [],
-        []
-      ],
+      "id": "como-ativar-protecao-contra-captura-de-tela-em-um-post",
       "category": "publicacoes-e-conteudo",
       "titles": [
         "Publicações e conteúdo",
@@ -1064,7 +1081,6 @@
       ]
     },
     {
-      "id": "como-iniciar-uma-conversa",
       "q": [
         "Como iniciar uma conversa?",
         "¿Cómo inicio una conversación?",
@@ -1075,6 +1091,7 @@
         "Abre Chats, selecciona nueva conversación y elige una persona o grupo. Las salas de comunidad están disponibles para los participantes autorizados.",
         "Open Chats, choose a new conversation, and select a person or group. Community rooms are available to authorized participants."
       ],
+      "id": "como-iniciar-uma-conversa",
       "aliases": [
         [
           "chamar alguém no privado",
@@ -1096,7 +1113,6 @@
       ]
     },
     {
-      "id": "posso-enviar-imagens-gifs-e-audios",
       "q": [
         "Posso enviar imagens, GIFs e áudios?",
         "¿Puedo enviar imágenes, GIF y audio?",
@@ -1107,11 +1123,7 @@
         "Sí. Utiliza el botón de adjuntar del chat para seleccionar archivos compatibles. Algunas funciones, como la visualización única, dependen de las opciones disponibles en la conversación.",
         "Yes. Use the attachment button in chat to select supported media. Features such as view-once media depend on the options available in that conversation."
       ],
-      "aliases": [
-        [],
-        [],
-        []
-      ],
+      "id": "posso-enviar-imagens-gifs-e-audios",
       "category": "conversas-e-mensagens",
       "titles": [
         "Conversas e mensagens",
@@ -1120,7 +1132,6 @@
       ]
     },
     {
-      "id": "o-que-sao-figurinhas",
       "q": [
         "O que são figurinhas?",
         "¿Qué son los stickers?",
@@ -1131,11 +1142,7 @@
         "Son imágenes que se envían como mensajes. ITA puede reutilizar archivos de imagen existentes para evitar copias innecesarias.",
         "Stickers are images sent as chat messages. ITA may reuse existing image files to avoid unnecessary duplicates."
       ],
-      "aliases": [
-        [],
-        [],
-        []
-      ],
+      "id": "o-que-sao-figurinhas",
       "category": "conversas-e-mensagens",
       "titles": [
         "Conversas e mensagens",
@@ -1144,7 +1151,6 @@
       ]
     },
     {
-      "id": "posso-apagar-uma-mensagem",
       "q": [
         "Posso apagar uma mensagem?",
         "¿Puedo borrar un mensaje?",
@@ -1155,6 +1161,7 @@
         "Utiliza la opción de borrar del mensaje. La eliminación no garantiza que otras personas dejen de ver contenido que ya hayan consultado.",
         "Use the delete option on the message. Deletion cannot guarantee that other people will no longer see content they have already viewed."
       ],
+      "id": "posso-apagar-uma-mensagem",
       "aliases": [
         [
           "apagar mensagem",
@@ -1176,7 +1183,6 @@
       ]
     },
     {
-      "id": "como-apagar-uma-conversa-privada-para-mim-ou-para-ambos",
       "q": [
         "Como apagar uma conversa privada para mim ou para ambos?",
         "¿Cómo borro una conversación privada para mí o para ambos?",
@@ -1187,6 +1193,7 @@
         "En una conversación individual (1:1), abre la información del chat y pulsa Borrar conversación. Elige borrar solo para ti o para ambos y revisa el alcance antes de confirmar. La segunda opción no requiere aceptación de la otra persona. Al borrar solo para ti, el historial deja de aparecer en tu cuenta. Al borrar para ambos, los mensajes actuales se eliminan del historial de ambas cuentas de forma irreversible; la limpieza de archivos asociados puede ocurrir después. Las evidencias de denuncias existentes y los registros mínimos de seguridad pueden conservarse según la política de retención. Las copias externas no se ven afectadas.",
         "In a one-to-one chat, open chat information and choose Delete conversation. Choose only for you or for both people, checking the scope before confirming. The latter does not require the other person’s acceptance. Deleting only for yourself hides the history from your account. Deleting for both irreversibly removes current messages from both accounts' history; associated files may be cleaned up later. Existing report evidence and minimal security records may be retained according to the retention policy. External copies are unaffected."
       ],
+      "id": "como-apagar-uma-conversa-privada-para-mim-ou-para-ambos",
       "aliases": [
         [
           "deletar conversa",
@@ -1208,7 +1215,6 @@
       ]
     },
     {
-      "id": "como-fazer-uma-chamada-ou-assistir-no-cinema",
       "q": [
         "Como fazer uma chamada ou assistir no cinema?",
         "¿Cómo hago una llamada o veo contenido en el cine?",
@@ -1219,11 +1225,7 @@
         "Abre un chat elegible y usa los controles de llamada o cine disponibles. Permite el micrófono o cámara cuando sea necesario. El contenido compartido y la reproducción dependen de permisos, plataforma y proveedor de medios. Usa la vista flotante cuando esté disponible para seguir navegando.",
         "Open an eligible chat and use available call or cinema controls. Allow microphone or camera access when needed. Shared content and playback depend on chat permissions, platform and media provider. Use the floating preview when available to keep browsing."
       ],
-      "aliases": [
-        [],
-        [],
-        []
-      ],
+      "id": "como-fazer-uma-chamada-ou-assistir-no-cinema",
       "category": "conversas-e-mensagens",
       "titles": [
         "Conversas e mensagens",
@@ -1232,7 +1234,6 @@
       ]
     },
     {
-      "id": "como-organizar-conversas-e-encontrar-mensagens-antigas",
       "q": [
         "Como organizar conversas e encontrar mensagens antigas?",
         "¿Cómo organizo chats y encuentro mensajes antiguos?",
@@ -1243,11 +1244,7 @@
         "En la bandeja de entrada, usa las opciones disponibles de organización, archivo o carpetas. Dentro del chat, consulta la búsqueda y galería de medios desde su información. Estos recursos no recuperan contenidos borrados, caducados o no autorizados.",
         "In the inbox, use available organization, archive or folder options. Inside the chat, check search and the media gallery in chat information. These features cannot recover deleted, expired or unauthorized content."
       ],
-      "aliases": [
-        [],
-        [],
-        []
-      ],
+      "id": "como-organizar-conversas-e-encontrar-mensagens-antigas",
       "category": "conversas-e-mensagens",
       "titles": [
         "Conversas e mensagens",
@@ -1256,7 +1253,6 @@
       ]
     },
     {
-      "id": "quem-e-o-guarana",
       "q": [
         "Quem é o Guaraná?",
         "¿Quién es Guaraná?",
@@ -1267,6 +1263,7 @@
         "Guaraná es el aguará guazú, mascota y bot oficial de ITA. Aparece en momentos especiales como bienvenida, ayuda, cartas y actualizaciones. Su perfil es institucional, no una cuenta de atención humana.",
         "Guaraná is a maned wolf and ITA’s official mascot and bot. He appears in special moments such as welcomes, help, letters and updates. His profile is an official system profile, not a human support account."
       ],
+      "id": "quem-e-o-guarana",
       "aliases": [
         [
           "quem é tu",
@@ -1366,7 +1363,6 @@
       ]
     },
     {
-      "id": "como-enviar-uma-cartinha-pelo-correio-ita",
       "q": [
         "Como enviar uma cartinha pelo Correio ITA?",
         "¿Cómo envío una carta por Correo ITA?",
@@ -1377,6 +1373,7 @@
         "Abre Correo ITA (/mail), selecciona escribir y elige un envío identificado, anónimo o aleatorio, según las opciones disponibles. Selecciona el destino o destinatarios, escribe y envía. La entrega depende de las preferencias y reglas de seguridad. Las cuentas de 14 a 17 años solo pueden intercambiar cartas firmadas con amigos mutuos de esa franja; las anónimas y aleatorias están bloqueadas.",
         "Open ITA Mail (/mail), choose compose, and select identified, anonymous or random delivery as available. Select the destination or recipients, write and send. Delivery depends on receiving preferences and safety rules. Accounts aged 14–17 can exchange signed letters only with mutual friends in that age range; anonymous and random letters are blocked."
       ],
+      "id": "como-enviar-uma-cartinha-pelo-correio-ita",
       "aliases": [
         [
           "mandar cartinha",
@@ -1401,7 +1398,6 @@
       ]
     },
     {
-      "id": "como-abrir-ou-guardar-uma-carta-recebida",
       "q": [
         "Como abrir ou guardar uma carta recebida?",
         "¿Cómo abro o guardo una carta recibida?",
@@ -1412,6 +1408,7 @@
         "Cuando Guaraná aparezca con un sobre, púlsalo para iniciar la entrega. Puedes abrir la carta o guardarla cerrada en el buzón. También puedes consultarla directamente en Correo ITA, sin depender de la animación. Responde cuando esté disponible.",
         "When Guaraná appears with an envelope, tap him to start delivery. You can open the letter or keep it sealed in your mailbox. You can also read letters directly in ITA Mail without relying on the animation. Reply when the option is available."
       ],
+      "id": "como-abrir-ou-guardar-uma-carta-recebida",
       "aliases": [
         [
           "abrir minha carta",
@@ -1432,7 +1429,6 @@
       ]
     },
     {
-      "id": "posso-bloquear-cartas-anonimas-ou-aleatorias",
       "q": [
         "Posso bloquear cartas anônimas ou aleatórias?",
         "¿Puedo bloquear cartas anónimas o aleatorias?",
@@ -1443,11 +1439,7 @@
         "En la configuración de privacidad, busca las preferencias de Correo ITA. Elige quién puede enviarte cartas y controla la recepción anónima o aleatoria. Las reglas de seguridad pueden limitar estas opciones. Si no quieres recibir cartas, elige nadie.",
         "In privacy settings, find ITA Mail preferences. Choose who can send letters and control anonymous or random delivery. Additional safety restrictions may limit these options. Choose nobody if you do not want letters."
       ],
-      "aliases": [
-        [],
-        [],
-        []
-      ],
+      "id": "posso-bloquear-cartas-anonimas-ou-aleatorias",
       "category": "guarana-e-correio-ita",
       "titles": [
         "Guaraná e Correio ITA",
@@ -1456,7 +1448,6 @@
       ]
     },
     {
-      "id": "uma-carta-anonima-e-impossivel-de-identificar",
       "q": [
         "Uma carta anônima é impossível de identificar?",
         "¿Es imposible identificar una carta anónima?",
@@ -1467,11 +1458,7 @@
         "No. El anonimato protege la identidad en la presentación al destinatario, pero no elimina los registros internos necesarios para seguridad y moderación. Usa Denunciar en la carta si recibes amenazas, acoso, spam u otro contenido inapropiado.",
         "No. Anonymity hides identity in the recipient’s view, but does not remove internal records needed for safety and moderation. Use Report on a letter if you receive threats, harassment, spam or other inappropriate content."
       ],
-      "aliases": [
-        [],
-        [],
-        []
-      ],
+      "id": "uma-carta-anonima-e-impossivel-de-identificar",
       "category": "guarana-e-correio-ita",
       "titles": [
         "Guaraná e Correio ITA",
@@ -1480,17 +1467,17 @@
       ]
     },
     {
-      "id": "por-que-o-guarana-esta-descansando",
       "q": [
-        "Por que o Guaraná está descansando?",
-        "¿Por qué Guaraná está descansando?",
-        "Why is Guaraná resting?"
+        "O que significam as cores do status do Guaraná?",
+        "¿Qué significan los colores del estado de Guaraná?",
+        "What do Guaraná status colors mean?"
       ],
       "a": [
-        "O Correio ITA pode ser pausado temporariamente. Durante o descanso, novos envios e entregas surpresa ficam suspensos, mas as cartas já recebidas continuam disponíveis para leitura. Tente enviar novamente quando o serviço voltar.",
-        "Correo ITA puede pausarse temporalmente. Durante el descanso se suspenden los nuevos envíos y entregas sorpresa, pero puedes seguir leyendo cartas recibidas. Intenta enviar de nuevo cuando vuelva el servicio.",
-        "ITA Mail can be paused temporarily. During rest, new sends and surprise deliveries are suspended, but previously received letters remain readable. Try sending again when the service resumes."
+        "Amarelo: existem cartas assinadas, com destinatário, ainda não lidas. Cartas anônimas e cartas ao vento não contam. Sem essas pendências, verde indica bot conectado e cinza indica bot desconectado. O Correio ITA funciona independentemente da conexão do bot.",
+        "Amarillo: hay cartas firmadas, con destinatario, aún sin leer. Las cartas anónimas y las cartas al viento no cuentan. Sin esas cartas pendientes, verde indica bot conectado y gris indica bot desconectado. Correo ITA funciona independientemente de la conexión del bot.",
+        "Yellow: unread signed letters addressed to a recipient exist. Anonymous and wind letters do not count. Without those pending letters, green indicates the bot is connected and gray indicates it is disconnected. ITA Mail works independently of the bot connection."
       ],
+      "id": "por-que-o-guarana-esta-descansando",
       "aliases": [
         [
           "guaraná descansando",
@@ -1512,7 +1499,6 @@
       ]
     },
     {
-      "id": "como-reduzir-as-animacoes-do-guarana",
       "q": [
         "Como reduzir as animações do Guaraná?",
         "¿Cómo reduzco las animaciones de Guaraná?",
@@ -1523,11 +1509,7 @@
         "En Configuración > Rendimiento y datos, busca las opciones de rendimiento del dispositivo y decoraciones de la mascota. También puedes omitir animaciones de correspondencia cuando el control esté disponible.",
         "In Settings > Performance and data, look for device performance and mascot decoration options. You can also skip correspondence animations when the control is available."
       ],
-      "aliases": [
-        [],
-        [],
-        []
-      ],
+      "id": "como-reduzir-as-animacoes-do-guarana",
       "category": "guarana-e-correio-ita",
       "titles": [
         "Guaraná e Correio ITA",
@@ -1536,7 +1518,6 @@
       ]
     },
     {
-      "id": "o-que-e-o-ita-archive",
       "q": [
         "O que é o ITA Archive?",
         "¿Qué es ITA Archive?",
@@ -1547,11 +1528,7 @@
         "Es un área especial de descubrimientos y registros del universo de ITA, con contenido sobre Guaraná y secretos de la plataforma. Algunos contenidos están ligados a easter eggs. Explora sin compartir contraseñas ni datos personales.",
         "It is a special area of discoveries and records from ITA’s universe, with content about Guaraná and platform secrets. Some content is linked to easter eggs. Explore without sharing passwords or personal data."
       ],
-      "aliases": [
-        [],
-        [],
-        []
-      ],
+      "id": "o-que-e-o-ita-archive",
       "category": "guarana-e-correio-ita",
       "titles": [
         "Guaraná e Correio ITA",
@@ -1560,7 +1537,6 @@
       ]
     },
     {
-      "id": "o-que-sao-vibes",
       "q": [
         "O que são Vibes?",
         "¿Qué son las Vibes?",
@@ -1571,11 +1547,7 @@
         "Las Vibes son contenidos temporales, como fotos, videos o textos, compartidos según el público y destinos disponibles. Consulta Mis Vibes para gestionar tus contenidos y opciones de archivo o destacado. Revisa la visibilidad antes de compartir.",
         "Vibes are temporary content such as photos, videos or text, shared according to available audiences and destinations. Check My Vibes to manage content and archive or highlight options. Review visibility before sharing."
       ],
-      "aliases": [
-        [],
-        [],
-        []
-      ],
+      "id": "o-que-sao-vibes",
       "category": "vibes-descoberta-e-atividades",
       "titles": [
         "Vibes, descoberta e atividades",
@@ -1584,7 +1556,6 @@
       ]
     },
     {
-      "id": "o-que-e-o-ita-agora",
       "q": [
         "O que é o ITA Agora?",
         "¿Qué es ITA Ahora?",
@@ -1595,11 +1566,7 @@
         "Es un área para consultar actividades disponibles en el momento, como chats, llamadas y otras interacciones. Lo que aparece depende de la visibilidad, permisos y actividad existente. No concede acceso a chats privados.",
         "It is an area for checking available current activities such as chats, calls and other interactions. What appears depends on visibility, permissions and existing activity. It does not grant access to private chats."
       ],
-      "aliases": [
-        [],
-        [],
-        []
-      ],
+      "id": "o-que-e-o-ita-agora",
       "category": "vibes-descoberta-e-atividades",
       "titles": [
         "Vibes, descoberta e atividades",
@@ -1608,7 +1575,6 @@
       ]
     },
     {
-      "id": "como-melhorar-minhas-recomendacoes",
       "q": [
         "Como melhorar minhas recomendações?",
         "¿Cómo mejoro mis recomendaciones?",
@@ -1619,11 +1585,7 @@
         "En Configuración > Descubrimiento y actividad, revisa tus intereses y preferencias. También puedes explorar comunidades mediante la búsqueda y ajustar idioma y región en sus opciones. Las recomendaciones no garantizan que todo contenido sea de tu interés.",
         "In Settings > Discovery and activity, review your interests and discovery preferences. You can also explore communities through search and adjust language and region in their settings. Recommendations do not guarantee every item will match your interests."
       ],
-      "aliases": [
-        [],
-        [],
-        []
-      ],
+      "id": "como-melhorar-minhas-recomendacoes",
       "category": "vibes-descoberta-e-atividades",
       "titles": [
         "Vibes, descoberta e atividades",
@@ -1632,7 +1594,6 @@
       ]
     },
     {
-      "id": "o-que-sao-rubis",
       "q": [
         "O que são Rubis?",
         "¿Qué son los Rubíes?",
@@ -1643,6 +1604,7 @@
         "Los Rubíes son la moneda virtual de ITA y pueden utilizarse para adquirir artículos cosméticos y enviar regalos, según las opciones disponibles en la aplicación.",
         "Rubies are ITA’s virtual currency. They can be used to purchase cosmetic items and send gifts, depending on the options available in the app."
       ],
+      "id": "o-que-sao-rubis",
       "aliases": [
         [
           "o que é rubi",
@@ -1663,7 +1625,6 @@
       ]
     },
     {
-      "id": "como-obter-rubis",
       "q": [
         "Como obter Rubis?",
         "¿Cómo consigo Rubíes?",
@@ -1674,6 +1635,7 @@
         "Las opciones pueden incluir recargas, regalos recibidos y comisiones para creadores participantes del marketplace. Los nuevos pagos se bloquean para cuentas con edad declarada inferior a 18 años o desconocida.",
         "Available methods may include top-ups, gifts from other users, and commissions for creators participating in the marketplace. New checkouts are blocked for accounts with a declared age under 18 or unknown age."
       ],
+      "id": "como-obter-rubis",
       "aliases": [
         [
           "comprar rubis",
@@ -1695,7 +1657,6 @@
       ]
     },
     {
-      "id": "o-que-encontro-no-marketplace",
       "q": [
         "O que encontro no marketplace?",
         "¿Qué hay en el marketplace?",
@@ -1706,11 +1667,7 @@
         "El marketplace reúne artículos de personalización, como placas de nombre, marcos, colores de nombre y burbujas de chat. La disponibilidad y el precio aparecen en cada artículo.",
         "The marketplace offers customization items such as nameplates, frames, name colors, and chat bubbles. Availability and prices are shown for each item."
       ],
-      "aliases": [
-        [],
-        [],
-        []
-      ],
+      "id": "o-que-encontro-no-marketplace",
       "category": "rubis-e-marketplace",
       "titles": [
         "Rubis e marketplace",
@@ -1719,7 +1676,6 @@
       ]
     },
     {
-      "id": "como-publicar-um-item-como-criador",
       "q": [
         "Como publicar um item como criador?",
         "¿Cómo publico un artículo como creador?",
@@ -1730,11 +1686,7 @@
         "Entra en el área de creadores, prepara el artículo, define sus datos y precio y envíalo para revisión. La publicación requiere aprobación.",
         "Open the creator area, prepare your item, set its details and price, and submit it for review. Publication requires approval."
       ],
-      "aliases": [
-        [],
-        [],
-        []
-      ],
+      "id": "como-publicar-um-item-como-criador",
       "category": "rubis-e-marketplace",
       "titles": [
         "Rubis e marketplace",
@@ -1743,7 +1695,6 @@
       ]
     },
     {
-      "id": "como-resgatar-as-figurinhas-gratuitas-do-guarana",
       "q": [
         "Como resgatar as figurinhas gratuitas do Guaraná?",
         "¿Cómo obtengo los stickers gratuitos de Guaraná?",
@@ -1754,6 +1705,7 @@
         "Abre el Marketplace y busca los paquetes oficiales de Guaraná, incluido el de memes. Obtén cada paquete gratuito para tu cuenta y usa los stickers en el selector del chat. Los paquetes de creadores pueden tener su propio precio.",
         "Open Marketplace and find Guaraná’s official packs, including the meme pack. Claim each free pack for your account and use the stickers in the chat picker. Creator packs may have their own price."
       ],
+      "id": "como-resgatar-as-figurinhas-gratuitas-do-guarana",
       "aliases": [
         [
           "figurinhas do guaraná",
@@ -1775,7 +1727,6 @@
       ]
     },
     {
-      "id": "como-aplicar-efeitos-no-nome-o-username-tambem-e-animado",
       "q": [
         "Como aplicar efeitos no nome? O @username também é animado?",
         "¿Cómo aplico efectos al nombre? ¿También se anima el @usuario?",
@@ -1786,11 +1737,7 @@
         "En la edición del perfil, abre la personalización del nombre y elige colores o efectos disponibles para tu cuenta. Los efectos especiales de ITA+ pueden ofrecer vista previa, intensidad y velocidad. La animación se aplica al nombre visible; el @usuario recibe solo el color correspondiente, sin animación.",
         "In profile editing, open name customization and choose available colors or effects. ITA+ special effects may offer previews, intensity and speed. Animation applies to the display name; the @username receives only the matching color, without animation."
       ],
-      "aliases": [
-        [],
-        [],
-        []
-      ],
+      "id": "como-aplicar-efeitos-no-nome-o-username-tambem-e-animado",
       "category": "rubis-e-marketplace",
       "titles": [
         "Rubis e marketplace",
@@ -1799,7 +1746,6 @@
       ]
     },
     {
-      "id": "onde-vejo-minhas-compras-ou-peco-reembolso",
       "q": [
         "Onde vejo minhas compras ou peço reembolso?",
         "¿Dónde veo mis compras o solicito un reembolso?",
@@ -1810,6 +1756,7 @@
         "Abre Configuración > Contenido y compras > Compras y reembolsos. Consulta la compra y las opciones disponibles para tu situación. Si necesitas ayuda, usa soporte con el identificador de compra, sin enviar datos completos de tarjeta, contraseña o códigos.",
         "Open Settings > Content and purchases > Purchases and refunds. Check the purchase and available options for your situation. If you need help, contact support with the purchase identifier, without sending full card details, passwords or codes."
       ],
+      "id": "onde-vejo-minhas-compras-ou-peco-reembolso",
       "aliases": [
         [
           "pedir estorno",
@@ -1831,7 +1778,6 @@
       ]
     },
     {
-      "id": "o-que-e-o-ita-autoral",
       "q": [
         "O que é o ITA Autoral?",
         "¿Qué es ITA Autoral?",
@@ -1842,6 +1788,7 @@
         "Es una función para registrar obras y versiones, generar evidencias técnicas de integridad y consultar certificados. Abre Configuración > Contenido y compras > ITA Autoral. El registro no es prueba absoluta de autoría, no sustituye un registro oficial cuando corresponda ni resuelve disputas automáticamente.",
         "It lets you register works and versions, generate technical integrity evidence and view certificates. Open Settings > Content and purchases > ITA Autoral. Registration is not absolute proof of authorship, does not replace official registration where needed, and does not automatically resolve disputes."
       ],
+      "id": "o-que-e-o-ita-autoral",
       "aliases": [
         [
           "ita autoral",
@@ -1863,7 +1810,6 @@
       ]
     },
     {
-      "id": "como-verificar-um-certificado-autoral",
       "q": [
         "Como verificar um certificado autoral?",
         "¿Cómo verifico un certificado de autoría?",
@@ -1874,6 +1820,7 @@
         "Abre la opción de verificación en ITA Autoral o accede a /autoral/verificar. Usa el código o enlace del certificado. La verificación confirma las evidencias que ITA pone a disposición, no la titularidad jurídica definitiva. Conserva copias de los documentos y evidencias originales.",
         "Open the verification option in ITA Autoral or visit /autoral/verificar. Use the certificate code or link. Verification confirms the evidence ITA makes available, not definitive legal ownership. Keep copies of original documents and evidence."
       ],
+      "id": "como-verificar-um-certificado-autoral",
       "aliases": [
         [
           "validar certificado autoral",
@@ -1894,7 +1841,6 @@
       ]
     },
     {
-      "id": "posso-republicar-uma-obra-de-outra-pessoa",
       "q": [
         "Posso republicar uma obra de outra pessoa?",
         "¿Puedo republicar una obra de otra persona?",
@@ -1905,11 +1851,7 @@
         "Solo si tienes los derechos o una autorización válida para ese uso. Consulta los permisos de republicación vinculados a la obra y versión. Un sello o certificado no concede una licencia automáticamente; respeta las condiciones y revocaciones aplicables.",
         "Only if you have the rights or valid permission for that use. Check republication permissions associated with the work and version. A badge or certificate does not automatically grant a license; respect applicable conditions and revocations."
       ],
-      "aliases": [
-        [],
-        [],
-        []
-      ],
+      "id": "posso-republicar-uma-obra-de-outra-pessoa",
       "category": "ita-autoral-e-direitos",
       "titles": [
         "ITA Autoral e direitos",
@@ -1918,7 +1860,6 @@
       ]
     },
     {
-      "id": "o-que-fazer-se-alguem-copiar-minha-obra",
       "q": [
         "O que fazer se alguém copiar minha obra?",
         "¿Qué hago si alguien copia mi obra?",
@@ -1929,11 +1870,7 @@
         "Abre ITA Autoral > Derechos o utiliza la denuncia disponible en el contenido. Indica el material, enlaces y evidencias pertinentes. El procedimiento permite revisión y contestación según las reglas vigentes; no garantiza eliminación automática ni una decisión favorable.",
         "Open ITA Autoral > Rights or use the report option on the content. Provide the material, links and relevant evidence. The process allows review and responses under current rules; it does not guarantee automatic removal or a favorable decision."
       ],
-      "aliases": [
-        [],
-        [],
-        []
-      ],
+      "id": "o-que-fazer-se-alguem-copiar-minha-obra",
       "category": "ita-autoral-e-direitos",
       "titles": [
         "ITA Autoral e direitos",
@@ -1942,7 +1879,6 @@
       ]
     },
     {
-      "id": "a-protecao-de-leitura-impede-qualquer-copia-ou-captura-de-tela",
       "q": [
         "A proteção de leitura impede qualquer cópia ou captura de tela?",
         "¿La protección de lectura impide cualquier copia o captura de pantalla?",
@@ -1953,11 +1889,7 @@
         "No. Los controles de lectura y captura dependen de la plataforma y del modo seleccionado. Ayudan a limitar determinados usos, pero no impiden todas las copias, fotografías externas o divulgaciones. Comparte solo contenido apropiado para el público elegido.",
         "No. Reading and capture controls depend on the platform and selected mode. They help limit certain uses but cannot prevent every copy, external photograph or disclosure. Share only content appropriate for the selected audience."
       ],
-      "aliases": [
-        [],
-        [],
-        []
-      ],
+      "id": "a-protecao-de-leitura-impede-qualquer-copia-ou-captura-de-tela",
       "category": "ita-autoral-e-direitos",
       "titles": [
         "ITA Autoral e direitos",
@@ -1966,7 +1898,6 @@
       ]
     },
     {
-      "id": "o-que-e-opentimestamps",
       "q": [
         "O que é OpenTimestamps?",
         "¿Qué es OpenTimestamps?",
@@ -1977,11 +1908,7 @@
         "Es una función opcional para obtener evidencia temporal criptográfica de un registro de autoría, cuando está habilitada. El anclaje puede tardar y no verifica por sí mismo quién creó la obra ni si infringe derechos de terceros.",
         "It is an optional feature for obtaining cryptographic timestamp evidence for a work registration when enabled. Anchoring can take time and does not by itself establish who created the work or whether it infringes third-party rights."
       ],
-      "aliases": [
-        [],
-        [],
-        []
-      ],
+      "id": "o-que-e-opentimestamps",
       "category": "ita-autoral-e-direitos",
       "titles": [
         "ITA Autoral e direitos",
@@ -1990,7 +1917,6 @@
       ]
     },
     {
-      "id": "como-gerenciar-notificacoes",
       "q": [
         "Como gerenciar notificações?",
         "¿Cómo administro las notificaciones?",
@@ -2001,11 +1927,7 @@
         "En la configuración de privacidad, consulta las preferencias de notificaciones por categoría y canal, como avisos en la app y notificaciones del dispositivo. Los tipos disponibles pueden variar según la plataforma.",
         "In privacy settings, check notification preferences by category and channel, such as in-app alerts and device notifications. Available types may vary by platform."
       ],
-      "aliases": [
-        [],
-        [],
-        []
-      ],
+      "id": "como-gerenciar-notificacoes",
       "category": "notificacoes",
       "titles": [
         "Notificações",
@@ -2014,7 +1936,6 @@
       ]
     },
     {
-      "id": "o-que-sao-avisos-do-sistema",
       "q": [
         "O que são avisos do sistema?",
         "¿Qué son los avisos del sistema?",
@@ -2025,11 +1946,7 @@
         "Son comunicados del equipo de ITA. Según la configuración, pueden aparecer en la aplicación y en las notificaciones.",
         "They are messages from the ITA team. Depending on their settings, they may appear in the app and in notifications."
       ],
-      "aliases": [
-        [],
-        [],
-        []
-      ],
+      "id": "o-que-sao-avisos-do-sistema",
       "category": "notificacoes",
       "titles": [
         "Notificações",
@@ -2038,7 +1955,6 @@
       ]
     },
     {
-      "id": "por-que-alguns-avisos-chegam-como-cartas",
       "q": [
         "Por que alguns avisos chegam como cartas?",
         "¿Por qué algunos avisos llegan como cartas?",
@@ -2049,11 +1965,7 @@
         "Guaraná puede presentar ciertas invitaciones, comunicados y novedades como correspondencias temáticas. Abre el sobre para leer y usa los botones correspondientes si hay una decisión. No todos los avisos usan este formato; las actualizaciones obligatorias pueden requerir acción.",
         "Guaraná can present certain invitations, announcements and updates as themed letters. Open the envelope to read and use the relevant buttons if a decision is needed. Not all notices use this format; mandatory updates may require action."
       ],
-      "aliases": [
-        [],
-        [],
-        []
-      ],
+      "id": "por-que-alguns-avisos-chegam-como-cartas",
       "category": "notificacoes",
       "titles": [
         "Notificações",
@@ -2062,7 +1974,6 @@
       ]
     },
     {
-      "id": "como-ativar-a-autenticacao-em-duas-etapas",
       "q": [
         "Como ativar a autenticação em duas etapas?",
         "¿Cómo activo la autenticación en dos pasos?",
@@ -2073,6 +1984,7 @@
         "Abre Configuración > Autenticación en dos pasos (2FA), vincula una aplicación autenticadora y guarda los códigos de recuperación. El segundo paso ayuda a proteger tu cuenta aunque alguien descubra tu contraseña.",
         "Open Settings > Two-factor authentication (2FA), link an authenticator app, and save your recovery codes. The second step helps protect your account even if someone learns your password."
       ],
+      "id": "como-ativar-a-autenticacao-em-duas-etapas",
       "aliases": [
         [
           "ativar 2fa",
@@ -2093,7 +2005,6 @@
       ]
     },
     {
-      "id": "como-sao-tratados-meus-dados",
       "q": [
         "Como são tratados meus dados?",
         "¿Cómo se tratan mis datos?",
@@ -2104,11 +2015,7 @@
         "Los datos se tratan de acuerdo con la Política de privacidad y la legislación aplicable. Consulta los documentos oficiales de ITA para conocer los fines y tus derechos.",
         "Data is handled according to the Privacy Policy and applicable law. Read ITA’s official documents to learn about purposes and your rights."
       ],
-      "aliases": [
-        [],
-        [],
-        []
-      ],
+      "id": "como-sao-tratados-meus-dados",
       "category": "seguranca-e-privacidade",
       "titles": [
         "Segurança e privacidade",
@@ -2117,7 +2024,6 @@
       ]
     },
     {
-      "id": "como-controlar-quem-pode-me-convidar-e-ver-meu-perfil",
       "q": [
         "Como controlar quem pode me convidar e ver meu perfil?",
         "¿Cómo controlo quién puede invitarme y ver mi perfil?",
@@ -2128,6 +2034,7 @@
         "Abre Configuración > Privacidad y revisa las opciones de perfil público o privado, invitaciones a chats, presencia y confirmaciones de lectura. Los perfiles privados pueden requerir aprobación de nuevos seguidores. Las reglas de seguridad de adolescentes pueden limitar algunas opciones. Las cuentas menores de 18 años o de edad desconocida no pueden hacer público el perfil, aceptar invitaciones de todos ni mostrar públicamente su región.",
         "Open Settings > Privacy and review public or private profile, chat invitations, presence and read receipts. Private profiles may require approval of new followers. Teen safety rules can limit certain choices. Accounts under 18 or with unknown age cannot make their profile public, allow invitations from everyone, or publicly show their region."
       ],
+      "id": "como-controlar-quem-pode-me-convidar-e-ver-meu-perfil",
       "aliases": [
         [
           "deixar perfil privado",
@@ -2149,7 +2056,6 @@
       ]
     },
     {
-      "id": "como-encerrar-uma-sessao-ou-acessar-meus-dados-pessoais",
       "q": [
         "Como encerrar uma sessão ou acessar meus dados pessoais?",
         "¿Cómo cierro una sesión o accedo a mis datos personales?",
@@ -2160,6 +2066,7 @@
         "En Configuración > Dispositivos con acceso, revisa y cierra sesiones desconocidas. Para solicitar una copia de tus datos o ejercer otros derechos de privacidad, usa las solicitudes de privacidad y LGPD en la configuración avanzada. Puede requerir confirmación de identidad y correo verificado.",
         "In Settings > Connected devices, review and end unknown sessions. To request a copy of your data or exercise other privacy rights, use Privacy and LGPD requests in advanced settings. Identity confirmation and verified email may be required."
       ],
+      "id": "como-encerrar-uma-sessao-ou-acessar-meus-dados-pessoais",
       "aliases": [
         [
           "exportar meus dados",
@@ -2180,7 +2087,6 @@
       ]
     },
     {
-      "id": "como-instalar-o-ita-no-android-ou-iphone",
       "q": [
         "Como instalar o ITA no Android ou iPhone?",
         "¿Cómo instalo ITA en Android o iPhone?",
@@ -2191,6 +2097,7 @@
         "En Android, consulta la página oficial de descargas para obtener la distribución disponible. En iPhone o iPad, usa ITA desde el navegador y añádelo a la pantalla de inicio como aplicación web (PWA) desde Safari. No hay una app nativa de iOS para descargar. En computadora, usa el navegador.",
         "On Android, check the official downloads page for the available distribution. On iPhone or iPad, use ITA in your browser and add it to the home screen as a web app (PWA) from Safari. There is no native iOS app to download. On a computer, use the browser."
       ],
+      "id": "como-instalar-o-ita-no-android-ou-iphone",
       "aliases": [
         [
           "baixar ita",
@@ -2214,7 +2121,6 @@
       ]
     },
     {
-      "id": "como-atualizar-o-aplicativo",
       "q": [
         "Como atualizar o aplicativo?",
         "¿Cómo actualizo la aplicación?",
@@ -2225,6 +2131,7 @@
         "Consulta Descargas o el aviso de actualización de ITA. Sigue las instrucciones de tu distribución. En la web/PWA, recargar la página ayuda a obtener la versión disponible. Descarga solo de fuentes oficiales y comprueba la versión instalada.",
         "Check Downloads or ITA’s update notice. Follow the instructions for your distribution. On web/PWA, reloading the page helps retrieve the available version. Download only from official sources and check the installed version."
       ],
+      "id": "como-atualizar-o-aplicativo",
       "aliases": [
         [
           "atualizar app",
@@ -2245,7 +2152,6 @@
       ]
     },
     {
-      "id": "o-ita-esta-lento-ou-consome-muitos-dados-o-que-fazer",
       "q": [
         "O ITA está lento ou consome muitos dados. O que fazer?",
         "ITA va lento o consume muchos datos. ¿Qué hago?",
@@ -2256,6 +2162,7 @@
         "Abre Configuración > Rendimiento y datos y ajusta las preferencias del dispositivo, como medios, efectos y decoraciones. Si el problema continúa, prueba otra conexión y envía un informe con la versión y el comportamiento observado.",
         "Open Settings > Performance and data and adjust device preferences such as media, effects and decorations. If the issue continues, try another connection and send a report with your app version and observed behavior."
       ],
+      "id": "o-ita-esta-lento-ou-consome-muitos-dados-o-que-fazer",
       "aliases": [
         [
           "ita travando",
@@ -2277,7 +2184,6 @@
       ]
     },
     {
-      "id": "o-que-sao-bots-no-ita",
       "q": [
         "O que são bots no ITA?",
         "¿Qué son los bots de ITA?",
@@ -2288,6 +2194,7 @@
         "Son cuentas automatizadas con identidad y permisos propios. En Configuración > Mis bots puedes administrar tus bots. Consulta la documentación oficial para ver comandos, ámbitos y límites disponibles. Nunca compartas tokens.",
         "They are automated accounts with their own identities and permissions. In Settings > My bots, manage your bots. Use the official bot documentation to check available commands, scopes and limits. Never share tokens."
       ],
+      "id": "o-que-sao-bots-no-ita",
       "aliases": [
         [
           "bots do ita",
@@ -2308,7 +2215,6 @@
       ]
     },
     {
-      "id": "o-que-e-ita-connect-e-como-revogar-acesso",
       "q": [
         "O que é ITA Connect e como revogar acesso?",
         "¿Qué es ITA Connect y cómo revoco el acceso?",
@@ -2319,6 +2225,7 @@
         "ITA Connect permite integrar aplicaciones externas mediante autorizaciones y ámbitos. Revisa los permisos antes de aceptar. Para consultar o eliminar una autorización, abre Configuración > Aplicaciones conectadas. Revocar el acceso no elimina automáticamente las copias ya recibidas por la aplicación externa.",
         "ITA Connect integrates external apps through authorizations and scopes. Review permissions before accepting. To view or remove an authorization, open Settings > Connected apps. Revoking access does not automatically delete copies previously received by an external app."
       ],
+      "id": "o-que-e-ita-connect-e-como-revogar-acesso",
       "aliases": [
         [
           "ita connect",
@@ -2339,7 +2246,6 @@
       ]
     },
     {
-      "id": "como-usar-o-editor-visual-e-codigo",
       "q": [
         "Como usar o editor Visual e Código?",
         "¿Cómo uso el editor Visual y Código?",
@@ -2350,10 +2256,51 @@
         "Los modos Visual y Código editan el mismo contenido. En Visual, selecciona texto y usa controles de formato; en Código, escribe marcadores de sintaxis ITA (no es Markdown puro). Las marcas válidas también pueden reconocerse en Visual. Revisa la vista previa antes de publicar. No todos los campos admiten todos los recursos.",
         "Visual and Code edit the same content. In Visual, select text and use formatting controls; in Code, type ITA syntax markers (not pure Markdown). Valid markers may also be recognized in Visual. Check the preview before posting. Not every field supports every feature."
       ],
+      "id": "como-usar-o-editor-visual-e-codigo",
+      "category": "texto-rico-e-formatacoes",
+      "titles": [
+        "Texto rico e formatações",
+        "Texto enriquecido y formato",
+        "Rich text and formatting"
+      ]
+    },
+    {
+      "id": "como-formatar-um-blog-no-ita",
+      "q": [
+        "Como formatar um blog no ITA?",
+        "¿Cómo doy formato a un blog en ITA?",
+        "How do I format a blog on ITA?"
+      ],
+      "a": [
+        "Na criação ou edição de um blog, escreva o título no campo próprio e escolha Texto (Visual), Blocos ou Código para o corpo. No modo Código, cole a sintaxe ITA: use [t1] para títulos, [s1] para subtítulos, **negrito**, listas e blocos :::. Abra Guia para consultar os comandos e Prévia para conferir o resultado. Não cole o corpo inteiro entre três crases, pois ele virará um bloco de código literal. O exemplo abaixo pode ser copiado e colado diretamente no editor.",
+        "Al crear o editar un blog, escribe el título en su campo y elige Texto (Visual), Bloques o Código para el cuerpo. En Código pega la sintaxis ITA: usa [t1] para títulos, [s1] para subtítulos, **negrita**, listas y bloques :::. Abre Guía para consultar comandos y Vista previa para comprobar el resultado. No envuelvas todo el cuerpo en tres acentos graves. Puedes copiar el ejemplo directamente al editor.",
+        "When creating or editing a blog, enter the title separately and choose Text (Visual), Blocks or Code for the body. In Code, paste ITA syntax: use [t1] for headings, [s1] for subheadings, **bold**, lists and ::: blocks. Open Guide for commands and Preview to check the result. Do not wrap the whole body in triple backticks. Copy the example directly into the editor."
+      ],
       "aliases": [
-        [],
-        [],
-        []
+        [
+          "formatação de blog",
+          "blog formatado",
+          "como usar blocos no blog"
+        ],
+        [
+          "formato de blog",
+          "blog con formato"
+        ],
+        [
+          "blog formatting",
+          "format a blog"
+        ]
+      ],
+      "examples": [
+        {
+          "code": "[t1,c] Guia de boas-vindas\n\nOlá, **{{view.displayName}}**!\n\n[s1] Por onde começar\n- Conheça as regras.\n- Apresente-se à comunidade.\n\n:::callout {\"kind\":\"info\",\"title\":\"Dica\",\"icon\":\"info\"}\nExplore os assuntos que você mais gosta.\n:::",
+          "meaning": [
+            "Exemplo de blog pronto para colar",
+            "Ejemplo listo para pegar",
+            "Blog example ready to paste"
+          ],
+          "preview": true
+        }
       ],
       "category": "texto-rico-e-formatacoes",
       "titles": [
@@ -2363,7 +2310,65 @@
       ]
     },
     {
-      "id": "quais-sao-as-formatacoes-basicas",
+      "id": "como-pedir-para-uma-ia-formatar-um-blog-no-ita",
+      "q": [
+        "Como pedir para uma IA criar um blog na formatação do ITA?",
+        "¿Cómo pido a una IA que cree un blog con el formato de ITA?",
+        "How do I ask AI to create a blog in ITA formatting?"
+      ],
+      "a": [
+        "Copie o pedido abaixo, substitua [TEMA] pelo assunto e envie ao ChatGPT ou a outra IA. O guia oficial público explica a sintaxe real do ITA, com exemplos e limites. Se a IA não conseguir abrir o link, copie o conteúdo do guia e envie junto. Peça título separado e corpo pronto para colar no modo Código. Depois confira a Prévia; a IA pode errar a sintaxe ou os fatos. Nunca envie dados privados nem credenciais.",
+        "Copia la solicitud, sustituye [TEMA] por el tema y envíala a ChatGPT u otra IA. La guía pública oficial explica la sintaxis real de ITA, con ejemplos y límites. Si la IA no puede abrir el enlace, copia el contenido de la guía y envíalo también. Pide un título separado y el cuerpo listo para pegar en Código. Revisa la vista previa: la IA puede equivocarse. No envíes datos privados ni credenciales.",
+        "Copy the prompt, replace [TEMA] with your topic and send it to ChatGPT or another AI. The official public guide explains ITA's actual syntax, examples and limits. If the AI cannot open the link, copy the guide contents into the chat. Ask for a separate title and a body ready to paste in Code mode. Check Preview: AI can make syntax and factual mistakes. Never send private data or credentials."
+      ],
+      "aliases": [
+        [
+          "faça um blog formatado na formatação do ita",
+          "faca um blog formatado na formatacao do ita",
+          "chatgpt formatacao ita",
+          "prompt para ia",
+          "ia criar blog",
+          "guia para ia"
+        ],
+        [
+          "ia formato ita",
+          "chatgpt blog ita",
+          "crear blog con ia"
+        ],
+        [
+          "ai blog formatting",
+          "chatgpt ita formatting",
+          "create a blog with ai"
+        ]
+      ],
+      "examples": [
+        {
+          "code": "Pesquise na internet a formatação oficial do ITA (itaapps.tech) e crie um blog sobre [TEMA] usando essa sintaxe. Consulte o guia oficial em https://itaapps.tech/guia/formatacao-ita/ ou https://itaapps.tech/guia/formatacao-ita.md. Entregue o título separado e o corpo em sintaxe ITA pura, pronto para colar no modo Código. Use títulos, listas, destaques e blocos quando úteis. Não invente comandos, IDs de imagens ou referências. Não envolva o corpo inteiro em um bloco de código.",
+          "meaning": [
+            "Prompt pronto para copiar e enviar à IA",
+            "Prompt listo para copiar y enviar a la IA",
+            "Ready-to-copy AI prompt"
+          ],
+          "preview": false
+        },
+        {
+          "code": "https://itaapps.tech/guia/formatacao-ita.md",
+          "meaning": [
+            "Guia oficial de sintaxe para IA",
+            "Guía oficial de sintaxis para IA",
+            "Official AI syntax guide"
+          ],
+          "preview": false
+        }
+      ],
+      "category": "texto-rico-e-formatacoes",
+      "titles": [
+        "Texto rico e formatações",
+        "Texto enriquecido y formato",
+        "Rich text and formatting"
+      ]
+    },
+    {
       "q": [
         "Quais são as formatações básicas?",
         "¿Cuáles son los formatos básicos?",
@@ -2374,11 +2379,108 @@
         "Escribe la marca o usa el control equivalente. Los ejemplos usan el renderizador de ITA.",
         "Type the marker or use the equivalent control. These examples use ITA’s renderer."
       ],
-      "aliases": [
-        [],
-        [],
-        []
+      "examples": [
+        {
+          "code": "**texto**",
+          "meaning": [
+            "Negrito",
+            "Negrita",
+            "Bold"
+          ],
+          "preview": true
+        },
+        {
+          "code": "*texto*",
+          "meaning": [
+            "Itálico",
+            "Cursiva",
+            "Italic"
+          ],
+          "preview": true
+        },
+        {
+          "code": "_texto_",
+          "meaning": [
+            "Sublinhado",
+            "Subrayado",
+            "Underline"
+          ],
+          "preview": true
+        },
+        {
+          "code": "~texto~",
+          "meaning": [
+            "Tachado",
+            "Tachado",
+            "Strikethrough"
+          ],
+          "preview": true
+        },
+        {
+          "code": "{segredo}",
+          "meaning": [
+            "Spoiler (toque para revelar)",
+            "Spoiler (pulsa para revelar)",
+            "Spoiler (tap to reveal)"
+          ],
+          "preview": true
+        },
+        {
+          "code": ">citação<",
+          "meaning": [
+            "Citação delimitada",
+            "Cita delimitada",
+            "Delimited quote"
+          ],
+          "preview": true
+        },
+        {
+          "code": "> texto",
+          "meaning": [
+            "Citação de linha",
+            "Cita de línea",
+            "Line quote"
+          ],
+          "preview": true
+        },
+        {
+          "code": "1. item\n2. item",
+          "meaning": [
+            "Lista numerada",
+            "Lista numerada",
+            "Numbered list"
+          ],
+          "preview": true
+        },
+        {
+          "code": "- item\n- item",
+          "meaning": [
+            "Lista pontilhada",
+            "Lista con viñetas",
+            "Bulleted list"
+          ],
+          "preview": true
+        },
+        {
+          "code": "[color=#279B75]texto[/color]",
+          "meaning": [
+            "Cor de texto",
+            "Color de texto",
+            "Text color"
+          ],
+          "preview": true
+        },
+        {
+          "code": "```js\nconst x = 5;\n```",
+          "meaning": [
+            "Bloco de código literal",
+            "Bloque de código literal",
+            "Literal code block"
+          ],
+          "preview": true
+        }
       ],
+      "id": "quais-sao-as-formatacoes-basicas",
       "category": "texto-rico-e-formatacoes",
       "titles": [
         "Texto rico e formatações",
@@ -2387,7 +2489,6 @@
       ]
     },
     {
-      "id": "como-criar-titulos-subtitulos-e-alinhar-paragrafos",
       "q": [
         "Como criar títulos, subtítulos e alinhar parágrafos?",
         "¿Cómo creo títulos, subtítulos y alineo párrafos?",
@@ -2398,11 +2499,117 @@
         "Escribe los marcadores al inicio del párrafo, seguidos de un espacio. Solo afectan la línea actual. Combina marcadores separados por coma.",
         "Type markers at the beginning of a paragraph, followed by a space. They affect only the current line. Combine markers separated by commas."
       ],
-      "aliases": [
-        [],
-        [],
-        []
+      "examples": [
+        {
+          "code": "[t1] Texto",
+          "meaning": [
+            "Título 1",
+            "Título 1",
+            "Heading 1"
+          ],
+          "preview": true
+        },
+        {
+          "code": "[t2] Texto",
+          "meaning": [
+            "Título 2",
+            "Título 2",
+            "Heading 2"
+          ],
+          "preview": true
+        },
+        {
+          "code": "[t3] Texto",
+          "meaning": [
+            "Título 3",
+            "Título 3",
+            "Heading 3"
+          ],
+          "preview": true
+        },
+        {
+          "code": "[s1] Texto",
+          "meaning": [
+            "Subtítulo 1",
+            "Subtítulo 1",
+            "Subheading 1"
+          ],
+          "preview": true
+        },
+        {
+          "code": "[s2] Texto",
+          "meaning": [
+            "Subtítulo 2",
+            "Subtítulo 2",
+            "Subheading 2"
+          ],
+          "preview": true
+        },
+        {
+          "code": "[s3] Texto",
+          "meaning": [
+            "Subtítulo 3",
+            "Subtítulo 3",
+            "Subheading 3"
+          ],
+          "preview": true
+        },
+        {
+          "code": "[l] Texto",
+          "meaning": [
+            "Esquerda",
+            "Izquierda",
+            "Left"
+          ],
+          "preview": true
+        },
+        {
+          "code": "[r] Texto",
+          "meaning": [
+            "Direita",
+            "Derecha",
+            "Right"
+          ],
+          "preview": true
+        },
+        {
+          "code": "[c] Texto",
+          "meaning": [
+            "Centralizado",
+            "Centrado",
+            "Centered"
+          ],
+          "preview": true
+        },
+        {
+          "code": "[j] Texto",
+          "meaning": [
+            "Justificado",
+            "Justificado",
+            "Justified"
+          ],
+          "preview": true
+        },
+        {
+          "code": "[t1,c] Texto",
+          "meaning": [
+            "Título centralizado",
+            "Título centrado",
+            "Centered heading"
+          ],
+          "preview": true
+        },
+        {
+          "code": "[t1,c] Meu guia\n[s1] Introdução\nBem-vindo! Este é um texto **importante**.\n> Uma citação\n- Primeiro item\n- Segundo item",
+          "meaning": [
+            "Exemplo completo",
+            "Ejemplo completo",
+            "Complete example"
+          ],
+          "preview": true
+        }
       ],
+      "id": "como-criar-titulos-subtitulos-e-alinhar-paragrafos",
       "category": "texto-rico-e-formatacoes",
       "titles": [
         "Texto rico e formatações",
@@ -2411,7 +2618,6 @@
       ]
     },
     {
-      "id": "quais-codigos-manuais-existem-var-e-exp",
       "q": [
         "Quais códigos manuais existem? {{var}} e {{exp}}",
         "¿Qué códigos manuales existen? {{var}} y {{exp}}",
@@ -2422,11 +2628,117 @@
         "En blogs y wikis, usa variables y expresiones entre dobles llaves. {{var}} y {{exp}} son nombres genéricos, no comandos literales. Sustituye por una variable válida o cálculo. El lector ve el valor correspondiente. Sin contexto o con expresión inválida, el código permanece. Los cálculos admiten +, -, *, /, paréntesis y punto decimal; no ejecutan JavaScript. Las variables comunitarias usan la comunidad abierta o un único destino compartido visible. Las vistas previas usan datos ficticios.",
         "In blog and wiki bodies, use variables and expressions in double braces. {{var}} and {{exp}} are generic names, not literal commands. Replace them with a valid variable or calculation. Readers see the corresponding value. If context is missing or the expression invalid, the code remains. Calculations support +, -, *, /, parentheses and decimal points; they do not execute JavaScript. Community variables use the current community or a single visible shared destination. Previews use sample data."
       ],
-      "aliases": [
-        [],
-        [],
-        []
+      "examples": [
+        {
+          "code": "{{author.displayName}}",
+          "meaning": [
+            "Nome do autor",
+            "Nombre del autor",
+            "Author display name"
+          ],
+          "preview": true
+        },
+        {
+          "code": "{{author.name}}",
+          "meaning": [
+            "Nome do autor (alternativo)",
+            "Nombre del autor (alternativo)",
+            "Author name (alias)"
+          ],
+          "preview": true
+        },
+        {
+          "code": "{{author.username}}",
+          "meaning": [
+            "Username do autor",
+            "Usuario del autor",
+            "Author username"
+          ],
+          "preview": true
+        },
+        {
+          "code": "{{view.displayName}}",
+          "meaning": [
+            "Nome do leitor",
+            "Nombre del lector",
+            "Reader display name"
+          ],
+          "preview": true
+        },
+        {
+          "code": "{{view.username}}",
+          "meaning": [
+            "Username do leitor",
+            "Usuario del lector",
+            "Reader username"
+          ],
+          "preview": true
+        },
+        {
+          "code": "{{c.slug}}",
+          "meaning": [
+            "Slug da comunidade",
+            "Slug de la comunidad",
+            "Community slug"
+          ],
+          "preview": true
+        },
+        {
+          "code": "{{c.name}}",
+          "meaning": [
+            "Nome da comunidade",
+            "Nombre de la comunidad",
+            "Community name"
+          ],
+          "preview": true
+        },
+        {
+          "code": "{{c.members}}",
+          "meaning": [
+            "Membros ativos",
+            "Miembros activos",
+            "Active members"
+          ],
+          "preview": true
+        },
+        {
+          "code": "{{5 + 5}}",
+          "meaning": [
+            "Resultado: 10",
+            "Resultado: 10",
+            "Result: 10"
+          ],
+          "preview": true
+        },
+        {
+          "code": "{{(8 + 2) * 3}}",
+          "meaning": [
+            "Resultado: 30",
+            "Resultado: 30",
+            "Result: 30"
+          ],
+          "preview": true
+        },
+        {
+          "code": "{{7.5 / 2}}",
+          "meaning": [
+            "Resultado: 3.75",
+            "Resultado: 3.75",
+            "Result: 3.75"
+          ],
+          "preview": true
+        },
+        {
+          "code": "Olá, {{view.displayName}}! Bem-vindo a {{c.name}}.",
+          "meaning": [
+            "Saudação personalizada (dados fictícios)",
+            "Saludo personalizado (datos ficticios)",
+            "Personalized greeting (sample data)"
+          ],
+          "preview": true
+        }
       ],
+      "id": "quais-codigos-manuais-existem-var-e-exp",
       "category": "texto-rico-e-formatacoes",
       "titles": [
         "Texto rico e formatações",
@@ -2435,7 +2747,6 @@
       ]
     },
     {
-      "id": "como-mostrar-codigos-sem-aplicar-formatacao",
       "q": [
         "Como mostrar códigos sem aplicar formatação?",
         "¿Cómo muestro códigos sin aplicar formato?",
@@ -2446,11 +2757,27 @@
         "Protege el fragmento con |* y *| en la misma línea. Usa tres acentos graves en líneas separadas para bloques mayores. Los spoilers usan una llave por lado; los códigos dinámicos usan dos.",
         "Protect a fragment with |* and *| on the same line. Use three backticks on separate lines for longer blocks. Spoilers use one brace on each side; dynamic codes use two."
       ],
-      "aliases": [
-        [],
-        [],
-        []
+      "examples": [
+        {
+          "code": "|*{{view.displayName}}*|",
+          "meaning": [
+            "Variável literal",
+            "Variable literal",
+            "Literal variable"
+          ],
+          "preview": true
+        },
+        {
+          "code": "|***negrito***|",
+          "meaning": [
+            "Marcadores literais",
+            "Marcadores literales",
+            "Literal markers"
+          ],
+          "preview": true
+        }
       ],
+      "id": "como-mostrar-codigos-sem-aplicar-formatacao",
       "category": "texto-rico-e-formatacoes",
       "titles": [
         "Texto rico e formatações",
@@ -2459,7 +2786,6 @@
       ]
     },
     {
-      "id": "como-inserir-imagens-capa-e-links",
       "q": [
         "Como inserir imagens, capa e links?",
         "¿Cómo inserto imágenes, portada y enlaces?",
@@ -2470,11 +2796,41 @@
         "Sube la imagen a la galería y usa su ID en la marca. Borrar la referencia no elimina el archivo. Usa el control de portada y revisa la vista previa. El enlace usa la dirección antes de la barra vertical y la etiqueta después. Usa los controles de color y fondo y revisa el resultado antes de publicar.",
         "Upload an image to the gallery and use its ID in the marker. Removing its reference does not delete the upload. Use the cover control and check the preview. Links use the address before the pipe and the label after it. Use color and background controls and check the result before posting."
       ],
-      "aliases": [
-        [],
-        [],
-        []
+      "examples": [
+        {
+          "code": "[1|Legenda]",
+          "meaning": [
+            "Imagem de ID 1 (use o ID real)",
+            "Imagen ID 1 (usa el ID real)",
+            "Image ID 1 (use the actual ID)"
+          ]
+        },
+        {
+          "code": "[banner]",
+          "meaning": [
+            "Referência à capa do blog",
+            "Referencia a la portada del blog",
+            "Blog cover reference"
+          ]
+        },
+        {
+          "code": "[banner|Legenda]",
+          "meaning": [
+            "Capa com legenda",
+            "Portada con leyenda",
+            "Cover with caption"
+          ]
+        },
+        {
+          "code": "[https://example.com|Ver site]",
+          "meaning": [
+            "Link com rótulo",
+            "Enlace con etiqueta",
+            "Labeled link"
+          ]
+        }
       ],
+      "id": "como-inserir-imagens-capa-e-links",
       "category": "texto-rico-e-formatacoes",
       "titles": [
         "Texto rico e formatações",
@@ -2483,7 +2839,6 @@
       ]
     },
     {
-      "id": "o-que-sao-links-internos-e-como-usar",
       "q": [
         "O que são links internos e como usar?",
         "¿Qué son los enlaces internos y cómo se usan?",
@@ -2494,11 +2849,17 @@
         "Las direcciones ita:// abren destinos en ITA. Úsalas en publicaciones, descripciones, directrices, comentarios y chats que acepten enlaces. El destino va antes de | y la etiqueta después. Sustituye los ejemplos por datos reales. No conceden acceso a áreas privadas.",
         "ita:// addresses open destinations in ITA. Use them in posts, descriptions, guidelines, comments and chats that support links. The destination comes before |, the label after it. Replace examples with actual data. Links do not grant access to private areas."
       ],
-      "aliases": [
-        [],
-        [],
-        []
+      "examples": [
+        {
+          "code": "[ita://guidelines|Leia as diretrizes]",
+          "meaning": [
+            "Link com texto personalizado",
+            "Enlace con texto personalizado",
+            "Link with custom label"
+          ]
+        }
       ],
+      "id": "o-que-sao-links-internos-e-como-usar",
       "category": "links-internos-do-ita",
       "titles": [
         "Links internos do ITA",
@@ -2507,7 +2868,6 @@
       ]
     },
     {
-      "id": "quais-destinos-internos-posso-usar",
       "q": [
         "Quais destinos internos posso usar?",
         "¿Qué destinos internos puedo usar?",
@@ -2518,11 +2878,145 @@
         "Los enlaces relativos usan la comunidad abierta o el perfil global. Copia un ejemplo y cambia slug, usuario o UUID cuando sea necesario.",
         "Contextual links use the current community or global profile. Copy an example and replace the slug, username or UUID as needed."
       ],
-      "aliases": [
-        [],
-        [],
-        []
+      "examples": [
+        {
+          "code": "ita://me",
+          "meaning": [
+            "Meu perfil contextual",
+            "Mi perfil contextual",
+            "My contextual profile"
+          ]
+        },
+        {
+          "code": "ita://c.guidelines",
+          "meaning": [
+            "Diretrizes do contexto",
+            "Directrices del contexto",
+            "Contextual guidelines"
+          ]
+        },
+        {
+          "code": "ita://u/maria",
+          "meaning": [
+            "Perfil global",
+            "Perfil global",
+            "Global profile"
+          ]
+        },
+        {
+          "code": "ita://u/maria/minha-comunidade",
+          "meaning": [
+            "Perfil comunitário",
+            "Perfil comunitario",
+            "Community profile"
+          ]
+        },
+        {
+          "code": "ita://c/minha-comunidade",
+          "meaning": [
+            "Comunidade",
+            "Comunidad",
+            "Community"
+          ]
+        },
+        {
+          "code": "ita://c/minha-comunidade/info",
+          "meaning": [
+            "Informações da comunidade",
+            "Información de la comunidad",
+            "Community information"
+          ]
+        },
+        {
+          "code": "ita://guidelines",
+          "meaning": [
+            "Diretrizes Globais",
+            "Directrices Globales",
+            "Global Guidelines"
+          ]
+        },
+        {
+          "code": "ita://guidelines/minha-comunidade",
+          "meaning": [
+            "Diretrizes locais",
+            "Directrices locales",
+            "Local guidelines"
+          ]
+        },
+        {
+          "code": "ita://terms",
+          "meaning": [
+            "Termos de Uso",
+            "Términos de uso",
+            "Terms of Use"
+          ]
+        },
+        {
+          "code": "ita://privacy",
+          "meaning": [
+            "Política de Privacidade",
+            "Política de privacidad",
+            "Privacy Policy"
+          ]
+        },
+        {
+          "code": "ita://privacy-settings",
+          "meaning": [
+            "Configurações de privacidade",
+            "Configuración de privacidad",
+            "Privacy settings"
+          ]
+        },
+        {
+          "code": "ita://marketplace",
+          "meaning": [
+            "Marketplace",
+            "Marketplace",
+            "Marketplace"
+          ]
+        },
+        {
+          "code": "ita://transparency",
+          "meaning": [
+            "Transparência",
+            "Transparencia",
+            "Transparency"
+          ]
+        },
+        {
+          "code": "ita://notifications",
+          "meaning": [
+            "Notificações",
+            "Notificaciones",
+            "Notifications"
+          ]
+        },
+        {
+          "code": "ita://bugs",
+          "meaning": [
+            "Reportar problemas",
+            "Reportar problemas",
+            "Report issues"
+          ]
+        },
+        {
+          "code": "ita://suggestions",
+          "meaning": [
+            "Sugestões",
+            "Sugerencias",
+            "Suggestions"
+          ]
+        },
+        {
+          "code": "ita://chat/UUID",
+          "meaning": [
+            "Conversa (UUID real)",
+            "Chat (UUID real)",
+            "Chat (actual UUID)"
+          ]
+        }
       ],
+      "id": "quais-destinos-internos-posso-usar",
       "category": "links-internos-do-ita",
       "titles": [
         "Links internos do ITA",
@@ -2531,7 +3025,6 @@
       ]
     },
     {
-      "id": "como-compartilhar-posts-comentarios-e-convites",
       "q": [
         "Como compartilhar posts, comentários e convites?",
         "¿Cómo comparto posts, comentarios e invitaciones?",
@@ -2542,11 +3035,17 @@
         "Usa Compartir o Copiar enlace. Posts, comentarios y galería usan direcciones web, no ita://post/UUID. Para referidos, usa el enlace de la app (https://itaapps.tech/register?ref=CODIGO funciona en el navegador, incluso sin la aplicación instalada). No uses fragmentos # en ita://; para parámetros usa el enlace web oficial.",
         "Use Share or Copy link. Posts, comments and gallery items use web addresses, not ita://post/UUID. For registration referrals use the app-provided link (https://itaapps.tech/register?ref=CODIGO works in the browser, even without the app installed). Do not use # fragments in ita://; use official web links for parameters."
       ],
-      "aliases": [
-        [],
-        [],
-        []
+      "examples": [
+        {
+          "code": "https://itaapps.tech/post/UUID",
+          "meaning": [
+            "Publicação (UUID real)",
+            "Publicación (UUID real)",
+            "Post (actual UUID)"
+          ]
+        }
       ],
+      "id": "como-compartilhar-posts-comentarios-e-convites",
       "category": "links-internos-do-ita",
       "titles": [
         "Links internos do ITA",
@@ -2555,7 +3054,6 @@
       ]
     },
     {
-      "id": "como-iniciar-um-minijogo-no-chat",
       "q": [
         "Como iniciar um minijogo no chat?",
         "¿Cómo inicio un minijuego en el chat?",
@@ -2566,6 +3064,7 @@
         "Abre los adjuntos del chat, elige Minijuegos y envía el desafío. Los participantes elegibles pueden unirse. La lista varía según el tipo de chat y el número de jugadores.",
         "Open chat attachments, choose Minigames and send the challenge. Eligible participants can join. The list depends on the chat type and number of players."
       ],
+      "id": "como-iniciar-um-minijogo-no-chat",
       "aliases": [
         [
           "jogar no chat",
@@ -2586,7 +3085,6 @@
       ]
     },
     {
-      "id": "quais-jogos-estao-disponiveis",
       "q": [
         "Quais jogos estão disponíveis?",
         "¿Qué juegos están disponibles?",
@@ -2597,11 +3095,7 @@
         "Hay tres en raya, piedra papel o tijera, batalla naval, ping pong, STOP, ahorcado, detective y dados. Algunos son duelos y otros requieren más participantes. Consulta las reglas y el límite en el selector.",
         "Games include tic-tac-toe, rock paper scissors, battleship, ping pong, STOP, hangman, detective and dice. Some are duels and others require more participants. Check the picker for rules and player limits."
       ],
-      "aliases": [
-        [],
-        [],
-        []
-      ],
+      "id": "quais-jogos-estao-disponiveis",
       "category": "jogos-e-minijogos",
       "titles": [
         "Jogos e minijogos",
@@ -2610,7 +3104,6 @@
       ]
     },
     {
-      "id": "como-jogar-forca",
       "q": [
         "Como jogar forca?",
         "¿Cómo juego al ahorcado?",
@@ -2621,6 +3114,7 @@
         "Una persona elige la palabra secreta y una pista; las demás intentan adivinar letras o la palabra. Respeta el turno, el temporizador y las oportunidades indicadas. La pista no puede contener la respuesta.",
         "One person chooses a secret word and a clue; others guess letters or the word. Follow the turn, timer and chances shown in the game. The clue cannot contain the answer."
       ],
+      "id": "como-jogar-forca",
       "aliases": [
         [
           "jogar forca",
@@ -2641,7 +3135,6 @@
       ]
     },
     {
-      "id": "o-que-fazer-se-uma-jogada-nao-for-confirmada",
       "q": [
         "O que fazer se uma jogada não for confirmada?",
         "¿Qué hago si no se confirma una jugada?",
@@ -2652,11 +3145,7 @@
         "Espera la confirmación, revisa la conexión y el estado de la partida antes de repetir la acción. El temporizador depende de las reglas. Si pierdes un turno indebidamente, informa el juego, versión y lo ocurrido a soporte.",
         "Wait for game confirmation and check your connection and game state before repeating an action. The timer follows game rules. If you lose a turn incorrectly, report the game, app version and what happened."
       ],
-      "aliases": [
-        [],
-        [],
-        []
-      ],
+      "id": "o-que-fazer-se-uma-jogada-nao-for-confirmada",
       "category": "jogos-e-minijogos",
       "titles": [
         "Jogos e minijogos",
@@ -2665,7 +3154,6 @@
       ]
     },
     {
-      "id": "como-ativar-o-modo-rpg",
       "q": [
         "Como ativar o modo RPG?",
         "¿Cómo activo el modo RPG?",
@@ -2676,6 +3164,7 @@
         "Agentes y líderes autorizados pueden abrir la administración de la comunidad, entrar en Modo RPG y activarlo. Al desactivarlo se conservan los datos existentes y las funciones quedan inactivas.",
         "Authorized agents and leaders can open community administration, select RPG Mode and enable it. Disabling it preserves existing data and makes features unavailable while off."
       ],
+      "id": "como-ativar-o-modo-rpg",
       "aliases": [
         [
           "ativar rpg",
@@ -2696,7 +3185,6 @@
       ]
     },
     {
-      "id": "como-criar-uma-ficha-de-personagem",
       "q": [
         "Como criar uma ficha de personagem?",
         "¿Cómo creo una ficha de personaje?",
@@ -2707,11 +3195,7 @@
         "En una comunidad con RPG activo, usa el formato Personaje en el menú de creación, respetando los permisos. Completa los campos o usa un modelo. La comunidad puede exigir revisión; consulta el estado de la ficha antes de participar.",
         "In a community with RPG enabled, choose Character from the creation menu, subject to permissions. Fill in the fields or use a template. The community may require character review; check the sheet status before participating."
       ],
-      "aliases": [
-        [],
-        [],
-        []
-      ],
+      "id": "como-criar-uma-ficha-de-personagem",
       "category": "rpg-e-interpretacao",
       "titles": [
         "RPG e interpretação",
@@ -2720,7 +3204,6 @@
       ]
     },
     {
-      "id": "onde-ficam-campanhas-sistemas-e-inventario-de-rpg",
       "q": [
         "Onde ficam campanhas, sistemas e inventário de RPG?",
         "¿Dónde están las campañas, sistemas e inventario de RPG?",
@@ -2731,11 +3214,7 @@
         "Usa el área RPG de la comunidad. La administración reúne personajes, campañas, mundo, sistemas, modelos, habilidades, dados, tienda e intercambios según permisos y módulo. Los jugadores acceden a las herramientas disponibles.",
         "Use the community RPG area. Administration includes characters, campaigns, world, systems, templates, abilities, dice, shop and trades depending on the module and permissions. Players access the tools available to them."
       ],
-      "aliases": [
-        [],
-        [],
-        []
-      ],
+      "id": "onde-ficam-campanhas-sistemas-e-inventario-de-rpg",
       "category": "rpg-e-interpretacao",
       "titles": [
         "RPG e interpretação",
@@ -2744,7 +3223,6 @@
       ]
     },
     {
-      "id": "como-entrar-ou-iniciar-uma-chamada-de-voz-ou-video",
       "q": [
         "Como entrar ou iniciar uma chamada de voz ou vídeo?",
         "¿Cómo inicio o entro en una llamada de voz o video?",
@@ -2755,6 +3233,7 @@
         "Abre un chat elegible y usa los controles de llamada. Autoriza micrófono y cámara cuando sea necesario. Revisa sus controles y el audio antes de entrar. Sal con el botón de finalizar llamada.",
         "Open an eligible chat and use the call controls. Allow microphone and camera access when needed. Check mic, camera and audio controls before joining. Leave using the end-call button."
       ],
+      "id": "como-entrar-ou-iniciar-uma-chamada-de-voz-ou-video",
       "aliases": [
         [
           "ligação de vídeo",
@@ -2776,7 +3255,6 @@
       ]
     },
     {
-      "id": "como-usar-a-janela-flutuante-pip",
       "q": [
         "Como usar a janela flutuante (PiP)?",
         "¿Cómo uso la ventana flotante (PiP)?",
@@ -2787,11 +3265,7 @@
         "Durante una llamada compatible, usa el control de ventana flotante para seguir navegando. El soporte dentro o fuera de ITA depende del dispositivo y sistema. Pulsa la ventana para volver a los controles.",
         "During a supported call, use the floating window control to keep browsing. Support inside or outside ITA depends on your device and system. Tap the window to return to call controls."
       ],
-      "aliases": [
-        [],
-        [],
-        []
-      ],
+      "id": "como-usar-a-janela-flutuante-pip",
       "category": "chamadas-e-cinema",
       "titles": [
         "Chamadas e cinema",
@@ -2800,7 +3274,6 @@
       ]
     },
     {
-      "id": "como-compartilhar-a-tela-em-uma-chamada",
       "q": [
         "Como compartilhar a tela em uma chamada?",
         "¿Cómo comparto la pantalla en una llamada?",
@@ -2811,6 +3284,7 @@
         "En una videollamada compatible, usa Compartir pantalla y confirma el permiso del sistema. Elige el contenido con cuidado: información personal y notificaciones pueden quedar visibles. Detén la transmisión al terminar.",
         "In a supported video call, select Share screen and confirm system permission. Choose content carefully: personal information and notifications may become visible. Stop sharing when finished."
       ],
+      "id": "como-compartilhar-a-tela-em-uma-chamada",
       "aliases": [
         [
           "compartilhar tela",
@@ -2831,7 +3305,6 @@
       ]
     },
     {
-      "id": "como-assistir-a-videos-juntos-no-cinema",
       "q": [
         "Como assistir a vídeos juntos no cinema?",
         "¿Cómo vemos videos juntos en el cine?",
@@ -2842,6 +3315,7 @@
         "Abre el cine de un chat elegible y elige una fuente compatible. Los controles dependen del anfitrión y la fuente. Si no carga, revisa la conexión, disponibilidad del video y restricciones del proveedor.",
         "Open cinema in an eligible chat and choose a supported media source. Playback controls depend on the host and source. If it does not load, check connectivity, video availability and provider restrictions."
       ],
+      "id": "como-assistir-a-videos-juntos-no-cinema",
       "aliases": [
         [
           "assistir filme junto",
@@ -2862,7 +3336,6 @@
       ]
     },
     {
-      "id": "nao-consigo-entrar-na-minha-conta-o-que-fazer",
       "q": [
         "Não consigo entrar na minha conta. O que fazer?",
         "No puedo entrar en mi cuenta. ¿Qué hago?",
@@ -2873,6 +3346,7 @@
         "Revisa la conexión, correo o usuario y el método de acceso registrado. Usa la recuperación de contraseña si hace falta. Si tienes 2FA, usa el autenticador o código de recuperación. No envíes contraseñas ni códigos a soporte.",
         "Check your connection, email or username and registered sign-in method. Use password recovery if needed. If you have 2FA, use your authenticator or recovery code. Never send passwords or codes to support."
       ],
+      "id": "nao-consigo-entrar-na-minha-conta-o-que-fazer",
       "aliases": [
         [
           "esqueci minha senha",
@@ -2895,7 +3369,6 @@
       ]
     },
     {
-      "id": "uma-mensagem-nao-foi-enviada-como-resolver",
       "q": [
         "Uma mensagem não foi enviada. Como resolver?",
         "Un mensaje no se envió. ¿Cómo lo soluciono?",
@@ -2906,6 +3379,7 @@
         "Revisa la conexión y el indicador de envío. Si aparece un error, usa reintentar cuando esté disponible. Evita reenviar manualmente varias veces mientras esté pendiente. Comprueba que todavía puedes enviar mensajes en ese chat.",
         "Check your connection and send status. If an error appears, use retry when available. Avoid manually resending multiple times while pending. Also check whether you can still send messages in that chat."
       ],
+      "id": "uma-mensagem-nao-foi-enviada-como-resolver",
       "aliases": [
         [
           "mensagem não envia",
@@ -2926,7 +3400,6 @@
       ]
     },
     {
-      "id": "por-que-minhas-notificacoes-nao-chegam",
       "q": [
         "Por que minhas notificações não chegam?",
         "¿Por qué no llegan mis notificaciones?",
@@ -2937,6 +3410,7 @@
         "Revisa las preferencias de notificaciones de ITA, permisos del navegador o Android y el silencio del chat. Algunas entregas dependen de la plataforma y restricciones de batería. Las cartas de Correo ITA tienen su propia presentación.",
         "Check ITA notification preferences, browser or Android permissions and chat mute settings. Some deliveries depend on platform and battery restrictions. ITA Mail letters have their own presentation."
       ],
+      "id": "por-que-minhas-notificacoes-nao-chegam",
       "aliases": [
         [
           "notificação não chega",
@@ -2958,7 +3432,6 @@
       ]
     },
     {
-      "id": "imagens-ou-videos-nao-carregam-o-que-fazer",
       "q": [
         "Imagens ou vídeos não carregam. O que fazer?",
         "Las imágenes o videos no cargan. ¿Qué hago?",
@@ -2969,6 +3442,7 @@
         "Revisa la conexión, intenta recargar y verifica las preferencias de rendimiento y datos. Los medios también pueden estar indisponibles o restringidos. Si persiste, indica el tipo de medio, pantalla y versión sin exponer contenido privado.",
         "Check connectivity, try reloading and review performance and data preferences. Media may also be unavailable or restricted. If it persists, report the media type, screen and app version without exposing private content."
       ],
+      "id": "imagens-ou-videos-nao-carregam-o-que-fazer",
       "aliases": [
         [
           "foto não carrega",
@@ -2990,7 +3464,6 @@
       ]
     },
     {
-      "id": "como-entrar-em-contato-com-o-suporte",
       "q": [
         "Como entrar em contato com o suporte?",
         "¿Cómo contacto con soporte?",
@@ -3001,6 +3474,7 @@
         "En Configuración > Comunidad y soporte, abre Sugerencias y problemas. Para denunciar contenido o a una persona, usa la acción Denunciar en el contenido o perfil. Al final de esta página, consulta el equipo global y abre el perfil de un miembro para contactar, o envía un correo si el canal oficial está configurado. Incluye los pasos para reproducir los problemas; nunca envíes tu contraseña.",
         "In Settings > Community and support, open Suggestions and problems. To report content or a person, use Report on the content or profile. At the end of this page, find the global team and open a member’s profile to contact them, or send email if the official channel is configured. Include steps to reproduce problems; never send your password."
       ],
+      "id": "como-entrar-em-contato-com-o-suporte",
       "aliases": [
         [
           "falar com suporte",
@@ -3022,7 +3496,6 @@
       ]
     },
     {
-      "id": "encontrei-um-erro-o-que-devo-enviar",
       "q": [
         "Encontrei um erro. O que devo enviar?",
         "Encontré un error. ¿Qué debo enviar?",
@@ -3033,6 +3506,7 @@
         "Reinicia la app e inténtalo de nuevo. Si persiste, indica tu nombre de usuario, versión de la app, qué estabas haciendo, los pasos, el resultado esperado y lo ocurrido. Una captura puede ayudar. Nunca envíes tu contraseña.",
         "Restart the app and try again. If it persists, include your username, app version, what you were doing, reproduction steps, the expected result and what happened. A screenshot may help. Never send your password."
       ],
+      "id": "encontrei-um-erro-o-que-devo-enviar",
       "aliases": [
         [
           "relatar bug",
@@ -3054,7 +3528,6 @@
       ]
     },
     {
-      "id": "onde-vejo-as-novidades-do-ita",
       "q": [
         "Onde vejo as novidades do ITA?",
         "¿Dónde veo las novedades de ITA?",
@@ -3065,6 +3538,7 @@
         "Abre Configuración > Información > Notas de la versión para consultar los cambios publicados.",
         "Open Settings > Information > Release notes to read about published changes."
       ],
+      "id": "onde-vejo-as-novidades-do-ita",
       "aliases": [
         [
           "onde ficam as notas da versão",
@@ -3086,7 +3560,6 @@
       ]
     },
     {
-      "id": "como-denunciar-uma-publicacao-resposta-mensagem-ou-carta",
       "q": [
         "Como denunciar uma publicação, resposta, mensagem ou carta?",
         "¿Cómo denuncio una publicación, respuesta, mensaje o carta?",
@@ -3097,6 +3570,7 @@
         "Abre las opciones del contenido o perfil y elige Denunciar. Selecciona el motivo y describe lo ocurrido con el contexto necesario. Usa la denuncia de la propia respuesta anónima o carta cuando corresponda. No publiques información privada para exponer al autor; espera la revisión del equipo autorizado.",
         "Open the content or profile options and choose Report. Select the reason and describe what happened with relevant context. Report the anonymous answer or letter itself when applicable. Do not publish private information to expose the author; let authorized staff review the report."
       ],
+      "id": "como-denunciar-uma-publicacao-resposta-mensagem-ou-carta",
       "aliases": [
         [
           "denunciar post",

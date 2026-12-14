@@ -4,4 +4,5 @@
 - Configuração privada: chat-bot-test/.env; até três chaves NVIDIA, orçamento compartilhado, sem segredos nos logs.
 - Teste: ./test-docker.sh; SDK npm test; backend usa PostgreSQL descartável.
 - Documentação canônica: ../../ita-app/docs/funcionalidades/guarana-sdk-ia.md.
+- Motor de presença: presence.js consulta referências autorizadas pelo backend; ativação independente via GUARANA_PRESENCE_ENABLED=1, sem ações punitivas.
 - Preservar código experimental sem ativar; nenhuma produção/SSH/DB real sem autorização explícita.

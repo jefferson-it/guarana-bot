@@ -36,6 +36,7 @@ REPLIES = {
     "bem e tu": ("Tô de boa! 🐺",),
     "bem e voce": ("Tô de boa! 🐺",),
     "to bem e tu": ("Tô bem também! E aí?",),
+    "tudo e tu": ("Tudo tranquilo por aqui! Que bom falar com você. 🐺", "Tô de boa também! Qual a boa de hoje?"),
     "tudo bem e tu": ("Tudo tranquilo por aqui! E aí, me conta as novidades.",),
     "tudo bem": ("Tudo ótimo por aqui! E contigo?",),
     "obrigado": ("De nada! 🐺",),
@@ -73,9 +74,64 @@ def greeting_key(value):
             return key
     return None
 
+RECIPROCAL_GREETING = re.compile(
+    r"(?:tudo(?: bem| certo| tranquilo| suave| otimo| joia)?|(?:to|estou|vou) bem|bem|de boa|suave|beleza|blz|tranquilo|joia|otimo|sim)?"
+    r" *(?:e )?(?:tu|voce|vc|ce)(?: (?:mano|guarana|meu parca|parca|vei))?"
+)
+
+def reciprocal_greeting(message):
+    value = normalize(message)
+    return value not in ("tu", "voce", "vc", "ce") and bool(RECIPROCAL_GREETING.fullmatch(value))
+
+# A greeting can contain several short clauses and a vocative in any position.
+# Consume only complete social clauses; a remaining product question is not
+# a greeting and must still reach the FAQ.
+_GREETING_HEAD = re.compile(r"^(?:o+i+e*|o+l+a+|o+p+a+|f+a+l+a+|s+a+l+v+e+|e+ *a+(?:i+|e+)|bom dia|boa tarde|boa noite)(?: |$)")
+_VOCATIVE = re.compile(r"\b(?:" + "|".join(re.escape(v) for v in sorted(VOCATIVES,key=len,reverse=True)) + r")\b")
+_HOW_ARE_YOU = re.compile(r"(?:como (?:vai|anda|ta|esta|(?:tu|voce|vc|ce) (?:vai|anda|ta|esta))|como (?:vai|ta|esta) (?:tu|voce|vc|ce)|tudo (?:bem|certo|suave|tranquilo|joia|otimo)(?: por ai| contigo| com voce)?|(?:ta|esta) (?:bem|suave|de boa)|qual a boa|de boa|beleza|blz|suave|tranquilo|joia|tudo bem por ai|e contigo)(?: hoje| por ai)?")
+
+def social_intent(message):
+    q = normalize(message)
+    if not q:
+        return None
+    q = " ".join(_VOCATIVE.sub(" ", q).split())
+    if reciprocal_greeting(q):
+        return "reciprocal"
+    if re.fullmatch(r"(?:obrigad[oa]|valeu|muito obrigad[oa]|brigad[oa]|agradeco|vlw)", q):
+        return "thanks"
+    if re.fullmatch(r"(?:perdao|desculpa|desculpe|foi mal|me desculpa|me perdoa)", q):
+        return "apology"
+    if re.fullmatch(r"(?:tchau|ate logo|ate mais|ate amanha|fui|vou nessa|boa noite vou dormir)", q):
+        return "farewell"
+    if re.fullmatch(r"(?:(?:to|estou|ando|fiquei) (?:muito )?(?:triste|desanimad[oa]|chatead[oa]|cansad[oa])|tive um dia ruim|hoje foi um dia dificil)", q):
+        return "encouragement"
+    # A substantive question after the greeting must not be swallowed.
+    rest = q
+    greeted = False
+    while head := _GREETING_HEAD.match(rest):
+        greeted = True
+        rest = rest[head.end():].strip()
+    if _HOW_ARE_YOU.fullmatch(rest):
+        return "checkin"
+    if greeted and not rest:
+        return "greeting"
+    if re.fullmatch(r"(?:bem|to bem|estou bem|vou bem|tudo|tudo certo|tudo otimo|tudo tranquilo|sim|aham|uhum|legal|que legal|massa|show|top|a{2,}|ah+|aham|kkkk+|haha+)", q):
+        return "acknowledgement"
+    return None
+
+SOCIAL_FALLBACKS = {
+    "greeting": "Opa, meu parça! Tudo bem? Em que posso ajudar no ITA?",
+    "checkin": "Tudo tranquilo por aqui! E como você tá? 🐺",
+    "thanks": "Tamo junto! 🐺",
+    "apology": "Tudo certo, meu parça! Vamos manter o respeito. Em que posso ajudar?",
+    "farewell": "Até mais! Foi bom conversar com você. 🐺",
+    "encouragement": "Poxa, sinto muito que seu dia esteja assim. Quer conversar um pouco?",
+    "acknowledgement": "Entendi! E aí, sobre o que quer conversar?",
+}
+
 def quick_reply(message):
     value = normalize(message)
-    options = REPLIES.get(value)
+    options = REPLIES["tudo e tu"] if reciprocal_greeting(value) else REPLIES.get(value)
     if not options:
         for suffix in sorted(VOCATIVES, key=len, reverse=True):
             if value.endswith(" " + suffix):

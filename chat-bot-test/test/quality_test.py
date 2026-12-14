@@ -14,7 +14,7 @@ class QualityTests(unittest.TestCase):
         self.assertIn("{} perguntas oficiais".format(len(worker.DATA["faq"])),result["text"])
         self.assertIn("/faq",result["text"])
         self.assertEqual(sum(line.startswith("• ") for line in result["text"].splitlines()),21)
-        self.assertIn("Perfil e conta (7)",result["text"])
+        self.assertIn("Perfil e conta ("+str(sum(item["category"]=="perfil-e-conta" for item in worker.DATA["faq"]))+")",result["text"])
         self.assertLess(len(result["text"]),1800)
         self.assertIn("Exemplo:",worker.run({"mode":"faq","text":""})["text"])
         self.assertIn("\n• ",worker.run({"mode":"faq","text":"novidades do ita"})["text"])
