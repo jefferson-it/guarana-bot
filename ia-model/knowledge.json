@@ -538,9 +538,9 @@
         "What are ITA’s global roles?"
       ],
       "a": [
-        "Master: titularidade máxima e única. Admin: administração global. Dev: administração global e desenvolvimento. Voluntário: moderação global limitada (advertências, silenciamentos, moderação de publicações e grupos), sem poderes de banir globalmente ou administrar selos. Usuário: sem cargo global. Cargos globais e comunitários são independentes; Admin, Dev e Voluntário exigem convite aceito.",
-        "Master: titularidad máxima y única. Admin: administración global. Dev: administración global y desarrollo. Voluntario: moderación global limitada (advertencias, silencios, moderación de publicaciones y grupos), sin poder de banear globalmente ni administrar insignias. Usuario: sin cargo global. Los cargos globales y comunitarios son independientes; Admin, Dev y Voluntario requieren invitación aceptada.",
-        "Master: unique highest ownership role. Admin: global administration. Dev: global administration and development. Volunteer: limited global moderation (warnings, mutes, moderation of posts and groups), without authority to globally ban or manage badges. User: no global role. Global and community roles are independent; Admin, Dev and Volunteer require an accepted invitation."
+        "Master: titularidade máxima e única. Admin: administração global. Dev: administração global e desenvolvimento. Moderador: moderação global limitada (advertências, silenciamentos, moderação de publicações e grupos), sem poderes de banir globalmente ou administrar selos. Usuário: sem cargo global. Cargos globais e comunitários são independentes; Admin, Dev e Voluntário exigem convite aceito.",
+        "Master: titularidad máxima y única. Admin: administración global. Dev: administración global y desarrollo. Moderador: moderación global limitada (advertencias, silencios, moderación de publicaciones y grupos), sin poder de banear globalmente ni administrar insignias. Usuario: sin cargo global. Los cargos globales y comunitarios son independientes; Admin, Dev y Voluntario requieren invitación aceptada.",
+        "Master: unique highest ownership role. Admin: global administration. Dev: global administration and development. Moderator: limited global moderation (warnings, mutes, moderation of posts and groups), without authority to globally ban or manage badges. User: no global role. Global and community roles are independent; Admin, Dev and Volunteer require an accepted invitation."
       ],
       "aliases": [
         [
@@ -617,9 +617,9 @@
         "How do special titles work?"
       ],
       "a": [
-        "A equipe global autorizada concede até um título especial por membro comum. Pode ter cor, texto ou imagem; toque para ver a descrição. Ao assumir qualquer cargo global, inclusive voluntário, o título é removido. Sair do cargo não o restaura automaticamente.",
-        "El equipo global autorizado concede hasta un título especial por miembro común. Puede tener color, texto o imagen; pulsa para ver la descripción. Al asumir cualquier cargo global, incluido voluntario, se elimina. Dejar el cargo no lo restaura automáticamente.",
-        "Authorized global staff grant up to one special title per regular member. It can have a color, text or image; tap to see its description. Taking any global role, including volunteer, removes it. Leaving that role does not restore it automatically."
+        "A equipe global autorizada concede até um título especial por membro comum. Pode ter cor, texto ou imagem; toque para ver a descrição. Ao assumir qualquer cargo global, inclusive moderador, o título é removido. Sair do cargo não o restaura automaticamente.",
+        "El equipo global autorizado concede hasta un título especial por miembro común. Puede tener color, texto o imagen; pulsa para ver la descripción. Al asumir cualquier cargo global, incluido moderador, se elimina. Dejar el cargo no lo restaura automáticamente.",
+        "Authorized global staff grant up to one special title per regular member. It can have a color, text or image; tap to see its description. Taking any global role, including moderator, removes it. Leaving that role does not restore it automatically."
       ],
       "aliases": [
         [],
@@ -1288,7 +1288,6 @@
           "você é um bot",
           "tu é um bot",
           "vc é um bot",
-          "você é uma ia",
           "quem é guaraná",
           "quem é o bot do ita"
         ],
@@ -1305,6 +1304,58 @@
           "are you a bot",
           "who is the ita bot",
           "introduce yourself"
+        ]
+      ],
+      "category": "guarana-e-correio-ita",
+      "titles": [
+        "Guaraná e Correio ITA",
+        "Guaraná y Correo ITA",
+        "Guaraná and ITA Mail"
+      ]
+    },
+    {
+      "id": "guarana-e-uma-ia",
+      "q": [
+        "O Guaraná é uma inteligência artificial?",
+        "¿Guaraná es una inteligencia artificial?",
+        "Is Guaraná an artificial intelligence?"
+      ],
+      "a": [
+        "Não sou uma IA generativa como o ChatGPT. Sou o robô oficial do ITA, alimentado com informações sobre a plataforma para esclarecer dúvidas e orientar os usuários. No FAQ, minhas respostas vêm de informações previamente fornecidas e revisadas, por isso posso não saber responder a todas as perguntas.",
+        "No soy una IA generativa como ChatGPT. Soy el bot oficial de ITA, alimentado con información sobre la plataforma para aclarar dudas y orientar a los usuarios. En las preguntas frecuentes, mis respuestas provienen de información proporcionada y revisada previamente, por lo que puede que no sepa responder todas las preguntas.",
+        "I'm not a generative AI like ChatGPT. I'm ITA's official bot, powered by information about the platform to answer questions and guide users. In the FAQ, my answers come from previously provided and reviewed information, so I may not be able to answer every question."
+      ],
+      "aliases": [
+        [
+          "você é uma ia",
+          "vc é ia",
+          "tu é uma ia",
+          "é ia",
+          "você é inteligência artificial",
+          "guaraná é ia",
+          "guaraná é uma ia",
+          "ele é ia",
+          "é uma ia",
+          "você é o chatgpt",
+          "usa ia generativa",
+          "como você responde"
+        ],
+        [
+          "eres una ia",
+          "eres ia",
+          "guaraná es ia",
+          "eres inteligencia artificial",
+          "eres chatgpt",
+          "usas ia generativa"
+        ],
+        [
+          "are you an ai",
+          "are you ai",
+          "is guarana ai",
+          "is guarana an ai",
+          "are you artificial intelligence",
+          "are you chatgpt",
+          "do you use generative ai"
         ]
       ],
       "category": "guarana-e-correio-ita",
