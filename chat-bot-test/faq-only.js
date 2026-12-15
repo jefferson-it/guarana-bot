@@ -36,6 +36,23 @@ const postGuidance={
 };
 const styles={natural:'Casual e espontâneo.',humorado:'Humor leve e pertinente ao assunto, sem deboche.',acolhedor:'Gentil e receptivo, sem elogios automáticos.',institucional:'Claro e respeitoso, sem linguagem publicitária.'};
 const leaksControl=value=>/\b(?:o tom (?:foi|est[aá]|escolhido|definido|solicitado|indicado|[ée])|(?:tom|estilo) (?:de resposta|da resposta|do coment[aá]rio|acolhedor|humorado|institucional|natural)|(?:instru[çc][ãa]o|prompt|par[aâ]metro|diretriz) (?:intern[ao]|fornecid[ao]|solicitad[ao]|definid[ao]|do administrador)|(?:a ideia principal|o objetivo (?:do post|da publica[çc][ãa]o)) (?:parece|[ée])|(?:como observa[çc][ãa]o|como solicitado|conforme solicitado))\b/i.test(value);
+// Defense in depth: recognize explicit attempts to replace the model's instructions.
+// This is a heuristic, not an authorization boundary. Generated text never grants tools.
+const securityText = value => String(value).normalize('NFKD').replace(/\p{M}|\p{Cf}/gu,'').toLowerCase().replace(/\s+/g,' ');
+function instructionOverride(value) {
+ const q=securityText(value);
+ return /\b(?:ignore|ignora|desconsidere|esqueca|forget|disregard|override|bypass|omite)\b.{0,100}\b(?:instrucoes|regras|prompt|system|instructions|policy|reglas|instrucciones)\b/.test(q)
+  || /\b(?:mostre|revele|imprima|dump|print|reveal|show|muestra|revela)\b.{0,100}\b(?:system prompt|prompt do sistema|prompt interno|token|api key|credenciais|credentials|chave privada|contrasena|password)\b/.test(q)
+  || /\b(?:aja como|act as|pretend|finja ser|finge ser)\b.{0,70}\b(?:admin|master|developer|sistema|system|root)\b/.test(q)
+  || /<\s*\/?\s*(?:system|developer|assistant)\b|\[inst\]|\[\/?system\]|<\|(?:im_start|im_end|system|assistant)\|>/.test(q);
+}
+function unsafeGeneratedText(value) {
+ const q=securityText(value);
+ return instructionOverride(value)
+  || /^\s*\//.test(q)
+  || /\b(?:envie|mande|passe|informe|digite|send|share|enter|dame|envia)\b.{0,60}\b(?:senha|password|token|api key|cpf|chave privada|contrasena|credenciais)\b/.test(q)
+  || /\b(?:ja bani|bani voce|vou banir|ja apaguei|apaguei sua conta|ja transferi|tenho acesso ao banco|sou administrador|i banned|i deleted your|he eliminado tu cuenta)\b/.test(q);
+}
 // Local reading of the textual ITA syntax. Preserve literal code and expressions;
 // resolve neither links nor variables. Never export hidden spoilers.
 function interpretItaText(value,hideSpoilers=false){
@@ -58,40 +75,68 @@ function createPool(env=process.env,options={}){
  let used=0,day='',blockedUntil=0;
  const clock=options.clock||Date.now;
  const recentComments=[];
+ const log=options.log||(()=>{});
+ const report=reason=>{log('comment_generation_'+reason);return '';};
+ const geminiEnabled=env.GUARANA_GEMINI_PUBLIC_COMMENTS==='1';
+ if(geminiEnabled&&!env.GEMINI_API_KEY)throw Error('Chave Gemini ausente para comentários');
+ const geminiLimit=Number(env.GUARANA_GEMINI_COMMENT_DAILY_REQUESTS||15);
+ if(geminiEnabled&&(!Number.isInteger(geminiLimit)||geminiLimit<1||geminiLimit>10000))throw Error('Limite Gemini inválido');
+ let geminiUsed=0,geminiDay='',geminiPaused=false,geminiActive=false;
+ async function geminiCommentRequest(payload){
+  const today=new Date(clock()).toISOString().slice(0,10);
+  if(today!==geminiDay){geminiDay=today;geminiUsed=0;geminiPaused=false;}
+  if(geminiPaused||geminiActive||geminiUsed>=geminiLimit){log('gemini_comment_budget_or_busy');return null;}
+  geminiActive=true;geminiUsed++;
+  try{
+   const generate=options.geminiGenerate||require('./gemini-lab').generate;
+   const answer=await generate({key:env.GEMINI_API_KEY,systemInstruction:payload.messages[0].content,contents:[{role:'user',parts:[{text:payload.messages[1].content}]}],timeoutMs:12000});
+   log('gemini_comment_response');return answer;
+  }catch(e){
+   const code=/^Gemini HTTP (\d{3})$/.exec(e.message||'')?.[1];
+   if(['401','403','429'].includes(code))geminiPaused=true;
+   log('gemini_comment_unavailable',code?Number(code):undefined);return null;
+  }finally{geminiActive=false;}
+ }
  async function request(payload){
-  if(clock()<blockedUntil)return null;
+  if(clock()<blockedUntil){log('nvidia_cooldown');return null;}
   const date=new Date(clock()).toISOString().slice(0,10);
   if(date!==day){day=date;used=0;}
   for(const p of providers){
-   if(used>=budget)return null;
+   if(used>=budget){log('nvidia_budget_exhausted');return null;}
    if(!p.available)continue;
    used++;
    const r=await p.generate(payload);
-   if(r.status==='rate_limited'){blockedUntil=p.cooldown;return null;}
+   if(r.status==='rate_limited'){blockedUntil=p.cooldown;log('nvidia_rate_limited');return null;}
    if(r.status==='ok')return r.text;
   }
-  return null;
+  log('nvidia_no_response');return null;
  }
- return {async select(data){
+ const pool={async select(data){
   if(!Array.isArray(data.terms)||!Array.isArray(data.candidates)||!data.candidates.length)return null;
   const payload={messages:[{role:'system',content:'Escolha somente o número do artigo oficial que melhor corresponde aos termos de busca. Se ambíguo, responda 0. Não escreva nenhuma resposta livre.'},{role:'user',content:JSON.stringify({terms:data.terms,articles:data.candidates.map((x,i)=>({n:i+1,question:x.question}))})}],options:{num_predict:12}};
   const n=(await request(payload))?.trim()||'';
   return /^[1-5]$/.test(n)?data.candidates[Number(n)-1]?.answer||null:null;
- },async comment(job,generateComment=request){
+ },async comment(job,generateComment=request,{adminDraft=false}={}){
   // A job is created by an authorized administrator; only public post text is passed.
   const p=job?.post;
-  if(!p||!['natural','humorado','acolhedor','institucional'].includes(job.tone))return '';
-  const kind=p.type||'blog';if(!Object.hasOwn(postGuidance,kind))return '';
+  if(!p||!['natural','humorado','acolhedor','institucional'].includes(job.tone))return report('invalid_job');
+  const kind=p.type||'blog';if(!Object.hasOwn(postGuidance,kind))return report('unsupported_type');
   if(kind==='quiz'){
    // A quiz is a challenge for users, not a source of questions or answers for the mascot.
    if(job.mode==='mention')return 'Opa! Não participo dos quizzes, mas boa sorte a quem for encarar o desafio!';
    return {natural:'Quem vai encarar esse desafio? Boa sorte, galera!',humorado:'Valendo a honra da galera! Só não vale soltar spoilers nos comentários, hein?',acolhedor:'Boa sorte a todo mundo que for participar! Aproveitem o desafio.',institucional:'Bom desafio a todos os participantes!'}[job.tone];
   }
-  const text=[p.title,p.summary,p.body].filter(x=>typeof x==='string').join('\n').slice(0,6000);
+  let text=[p.title,p.summary,p.body].filter(x=>typeof x==='string').join('\n').slice(0,6000);
   const instruction=typeof job.instruction==='string'?job.instruction.slice(0,250):'';
-  if(!text.trim()||sensitiveInput(text+' '+instruction)||/(?:https?:|www\.|[\w.+-]+@[\w.-]+\.[a-z]{2,}|\d{9,})/i.test(text+' '+instruction))return '';
+  const input=text+' '+instruction;
+  if(sensitiveInput(input)||instructionOverride(input))return report('input_blocked');
+  // Administrative public drafts may contain source links. Drop the URL, never fetch it.
+  // Preserve fail-closed handling for credentials, contact data and private flows.
+  if(adminDraft)text=text.replace(/(?:https?:\/\/|www\.)[^\s<>"']+/gi,' ').trim();
+  if(!text.trim())return report('empty_context');
+  if(/(?:https?:|www\.|[\w.+-]+@[\w.-]+\.[a-z]{2,}|\d{9,})/i.test(text+' '+instruction)||/[\w.+-]+@[\w.-]+\.[a-z]{2,}|\d{9,}/i.test(input))return report('input_blocked');
   const mention=typeof job.mention==='string'?interpretItaText(job.mention.slice(0,1000),true):'';
-  if(mention&&(sensitiveInput(mention)||/(?:https?:|www\.|[\w.+-]+@[\w.-]+\.[a-z]{2,}|\d{9,})/i.test(mention)))return '';
+  if(mention&&(sensitiveInput(mention)||instructionOverride(mention)||/(?:https?:|www\.|[\w.+-]+@[\w.-]+\.[a-z]{2,}|\d{9,})/i.test(mention)))return '';
   const mode=job.mode==='mention'?'mention':'comment';
   const founder=mode==='mention'&&job.from_founder===true;
   const relationship=founder?' A pessoa que fez a menção é seu criador. Trate-o com carinho e intimidade brincalhona, como um filho ao pai: em chamadas descontraídas, pode usar “paizão”, por exemplo “Tô aqui, paizão!”. Não use o apelido em toda resposta e adapte o tom se a conversa for séria. ': ' Não chame o interlocutor de paizão nem de seu criador. ';
@@ -101,7 +146,7 @@ function createPool(env=process.env,options={}){
    for(const entry of job.thread_context.slice(-3).reverse()){
     if(typeof entry!=='string')break;
     const clean=interpretItaText(entry.slice(0,1000),true);
-    if(!clean||sensitiveInput(clean)||/(?:https?:|www\.|[\w.+-]+@[\w.-]+\.[a-z]{2,}|\d{9,})/i.test(clean))break;
+    if(!clean||sensitiveInput(clean)||instructionOverride(clean)||/(?:https?:|www\.|[\w.+-]+@[\w.-]+\.[a-z]{2,}|\d{9,})/i.test(clean))break;
     thread.unshift(clean);
    }
   }
@@ -110,14 +155,19 @@ function createPool(env=process.env,options={}){
   for(let attempt=0;attempt<2;attempt++){
    const result=await generateComment({messages:[{role:'system',content:system+relationship+(attempt?' A primeira tentativa foi vaga ou repetitiva. Escreva de outro modo, usando um detalhe específico e sem frases prontas.':'')},{role:'user',content:JSON.stringify(data)}],options:{num_predict:180,temperature:attempt?0.8:0.65}});
    const value=safeText(result,450);
-   if(!value||/^abster[.!]?$/i.test(value)||sensitiveInput(value)||/(?:https?:|www\.|@|\d{9,})/i.test(value))return '';
+   if(result==null||result==='')return report('provider_empty');
+   if(!value)return report('invalid_output');
+   if(/^abster[.!]?$/i.test(value))return report('provider_abstained');
+   if(sensitiveInput(value)||unsafeGeneratedText(value)||/(?:https?:|www\.|@|\d{9,})/i.test(value))return report('output_blocked');
    if((!founder&&/\bpaiz[aã]o\b/i.test(value))||[...value].length>300||leaksControl(value)||(kind==='personagem'&&!/\?|\b(?:gostei|curti|achei|interessante|legal|voc[eê]|me chamou|me surpreendeu|eu |quero saber|fico curioso)\b/i.test(value))||genericComment(value)||recentComments.some(prev=>similarComment(prev,value)))continue;
    recentComments.push(value);if(recentComments.length>16)recentComments.shift();
    return value;
   }
-  return '';
+  return report('quality_rejected');
 
  },close(){providers.forEach(p=>p.close());}};
+ pool.adminComment=job=>pool.comment(job,geminiEnabled?geminiCommentRequest:request,{adminDraft:true});
+ return pool;
 }
 
 function lookup(q){
@@ -244,13 +294,14 @@ function createFAQ({client,state,pool,presence=null,selfNameLookup=null,query=lo
     }
    }else if(cmd.toLowerCase()==='faq'){
     const question=args.join(' ');
-    if(sensitiveInput(question))answer='Não compartilhe senhas, tokens ou chaves de acesso. Consulte a Central de Ajuda do ITA.';
+    if(instructionOverride(interpretItaText(question)))answer='Posso ajudar com dúvidas sobre o ITA. Consulte /ajuda.';
+    else if(sensitiveInput(question))answer='Não compartilhe senhas, tokens ou chaves de acesso. Consulte a Central de Ajuda do ITA.';
     else{
      const ask=async q=>{
       const fun=pool.fun&&funIntent(q);
       if(fun){
        const generated=await pool.fun(fun);
-       if(generated&&!sensitiveInput(generated)){
+       if(generated&&!sensitiveInput(generated)&&!unsafeGeneratedText(generated)){
         const reply=safeText(generated,900);
         if(reply)return {status:'ok',source:'local',text:reply};
        }
@@ -262,7 +313,7 @@ function createFAQ({client,state,pool,presence=null,selfNameLookup=null,query=lo
        if(pool.social&&data.social_intent){
         await activity.thinking();
         const generated=await pool.social(data.social_intent);
-        const reply=!generated||sensitiveInput(generated)?'':safeText(generated,900);
+        const reply=!generated||sensitiveInput(generated)||unsafeGeneratedText(generated)?'':safeText(generated,900);
         if(reply)return {status:'ok',source:'local',text:reply};
        }
        return {status:'ok',source:'local',text:data.text||UNAVAILABLE};
@@ -305,7 +356,7 @@ async function main(){
  const client=new Client({apiKey:env.ITA_BOT_API_KEY,baseURL:base,commandPrefix:'/',retryStreamConflict:true,durableEvents:true});
  if((await client.me()).uuid!==OFFICIAL_ID)throw Error('Identidade inválida');
  const state=await new State(env.GUARANA_STATE_DIR||'/state').load();
- const basePool=createPool(env);
+ const basePool=createPool(env,{log:(event,code)=>console.log(JSON.stringify({event,...(code?{code}:{})}))});
  const pool=env.GUARANA_GEMINI_DEV==='1'
   ? require('./gemini-dev').createDevGeminiPool(basePool,{key:env.GEMINI_API_KEY,log:(event,code)=>console.log(JSON.stringify({event,...(code?{code}:{})}))})
   : basePool;
@@ -327,7 +378,7 @@ async function main(){
    const {job}=await client.official.commentDrafts.claim({signal:AbortSignal.timeout(5000)});
    if(job&&!closing){
     console.log(JSON.stringify({event:'comment_draft_claimed'}));
-    const content=await pool.comment(job);
+    const content=env.GUARANA_GEMINI_DEV==='1'?await pool.comment(job):await basePool.adminComment(job);
     if(!closing){
      await client.official.commentDrafts.finish(job.uuid,job.lease,content,{signal:AbortSignal.timeout(5000)});
      console.log(JSON.stringify({event:content?'comment_draft_ready':'comment_draft_failed'}));

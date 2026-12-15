@@ -23,12 +23,12 @@ function buildTurn(index,history=[]){
  const facts=catalog.filter(row=>ids.includes(row.id)).map(row=>({question:row.q[0],answer:row.a[0]}));
  return [...history.slice(-6),{role:'user',parts:[{text:JSON.stringify({question,officialFAQ:facts})}]}];
 }
-async function generate({key,contents,fetchImpl=fetch}){
+async function generate({key,contents,fetchImpl=fetch,systemInstruction=PERSONA,timeoutMs=20000}){
  if(typeof key!=='string'||!key.trim()||/\s/.test(key))throw Error('Chave ausente ou inválida');
  const res=await fetchImpl('https://generativelanguage.googleapis.com/v1beta/models/'+MODEL+':generateContent',{
-  method:'POST',redirect:'error',signal:AbortSignal.timeout(20000),
+  method:'POST',redirect:'error',signal:AbortSignal.timeout(timeoutMs),
   headers:{'content-type':'application/json','x-goog-api-key':key},
-  body:JSON.stringify({systemInstruction:{parts:[{text:PERSONA}]},contents,generationConfig:{maxOutputTokens:512,temperature:0.7}})
+  body:JSON.stringify({systemInstruction:{parts:[{text:systemInstruction}]},contents,generationConfig:{maxOutputTokens:512,temperature:0.7}})
  });
  if(!res.ok)throw Error('Gemini HTTP '+res.status);
  const json=await res.json();
