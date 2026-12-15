@@ -389,3 +389,31 @@ test('administrative Gemini respects quota and never falls back on refusal',asyn
   assert.ok(events.some(e=>e[0]==='gemini_comment_budget_or_busy'));
  }finally{pool.close();}
 });
+
+test('administrative Gemini vision sends inline media only to the authorized generation path',async()=>{
+ const media={inlineData:{mimeType:'image/png',data:'aGVsbG8='}};
+ const calls=[];
+ const pool=createPool({GUARANA_GEMINI_PUBLIC_COMMENTS:'1',GUARANA_GEMINI_DRAFT_VISION:'1',GEMINI_API_KEY:'fake'},{fetchDraftVisuals:async()=>[media],geminiGenerate:async req=>{
+  calls.push(req);
+  assert.deepEqual(req.contents[0].parts[1],media);
+  assert.match(req.systemInstruction,/Não identifique pessoas/);
+  return 'Esse instrumento tem um acabamento interessante! Você costuma tocar?';
+ }});
+ try{
+  assert.match(await pool.adminComment({tone:'natural',post:{type:'photo'}}),/instrumento/);
+  assert.equal(await pool.comment({tone:'natural',post:{type:'photo'}}),'');
+  assert.equal(calls.length,1);
+ }finally{pool.close();}
+});
+
+test('administrative description fallback never attaches media when vision is disabled',async()=>{
+ const pool=createPool({GUARANA_GEMINI_PUBLIC_COMMENTS:'1',GEMINI_API_KEY:'fake'},{fetchDraftVisuals:async()=>assert.fail('vision disabled'),geminiGenerate:async req=>{
+  assert.equal(req.contents[0].parts.length,1);
+  assert.match(req.systemInstruction,/sem afirmar ter visto/);
+  assert.equal(JSON.parse(req.contents[0].parts[0].text).operator_description,'O post mostra um órgão');
+  return 'Quem por aqui gosta de tocar órgão?';
+ }});
+ try{
+  assert.match(await pool.adminComment({tone:'natural',instruction:'O post mostra um órgão',post:{type:'photo'}}),/órgão/);
+ }finally{pool.close();}
+});
