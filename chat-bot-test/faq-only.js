@@ -78,10 +78,14 @@ function createPool(env=process.env,options={}){
  const log=options.log||(()=>{});
  const report=reason=>{log('comment_generation_'+reason);return '';};
  const geminiEnabled=env.GUARANA_GEMINI_PUBLIC_COMMENTS==='1';
+ const editorialEnabled=!!env.GEMINI_API_KEY&&env.GUARANA_GEMINI_EDITORIAL!=='0'&&env.GUARANA_GEMINI_DEV!=='1';
  const visionEnabled=geminiEnabled&&env.GUARANA_GEMINI_DRAFT_VISION==='1';
- if(geminiEnabled&&!env.GEMINI_API_KEY)throw Error('Chave Gemini ausente para comentários');
+ const {readGeminiKeys,createGeminiRequester}=require('./gemini-keys');
+ const geminiKeys=readGeminiKeys(env);
+ const geminiGenerate=createGeminiRequester(geminiKeys,options.geminiGenerate||require('./gemini-lab').generate);
+ if(geminiEnabled&&!geminiKeys.length)throw Error('Chave Gemini ausente para comentários');
  const geminiLimit=Number(env.GUARANA_GEMINI_COMMENT_DAILY_REQUESTS||15);
- if(geminiEnabled&&(!Number.isInteger(geminiLimit)||geminiLimit<1||geminiLimit>10000))throw Error('Limite Gemini inválido');
+ if((geminiEnabled||editorialEnabled)&&(!Number.isInteger(geminiLimit)||geminiLimit<1||geminiLimit>10000))throw Error('Limite Gemini inválido');
  let geminiUsed=0,geminiDay='',geminiPaused=false,geminiActive=false;
  async function geminiCommentRequest(payload){
   const today=new Date(clock()).toISOString().slice(0,10);
@@ -89,8 +93,7 @@ function createPool(env=process.env,options={}){
   if(geminiPaused||geminiActive||geminiUsed>=geminiLimit){log('gemini_comment_budget_or_busy');return null;}
   geminiActive=true;geminiUsed++;
   try{
-   const generate=options.geminiGenerate||require('./gemini-lab').generate;
-   const answer=await generate({key:env.GEMINI_API_KEY,systemInstruction:payload.messages[0].content,contents:[{role:'user',parts:[{text:payload.messages[1].content},...(payload.visualParts||[])]}],timeoutMs:18000});
+   const answer=await geminiGenerate({systemInstruction:payload.messages[0].content,contents:[{role:'user',parts:[{text:payload.messages[1].content},...(payload.visualParts||[])]}],timeoutMs:18000,...(payload.editorial?{maxOutputTokens:2048,requireComplete:true}:{})});
    log('gemini_comment_response');return answer;
   }catch(e){
    const code=/^Gemini HTTP (\d{3})$/.exec(e.message||'')?.[1];
@@ -168,6 +171,15 @@ function createPool(env=process.env,options={}){
   return report('quality_rejected');
 
  },close(){providers.forEach(p=>p.close());}};
+ pool.editorialEnabled=editorialEnabled;
+ pool.editorial=async draft=>{
+  if(!editorialEnabled||!draft||!['note','blog'].includes(draft.kind)||typeof draft.title!=='string'||typeof draft.body!=='string'||typeof draft.instruction!=='string'||[...draft.title].length>200||[...draft.body].length>5000||[...draft.instruction].length>500)return '';
+  const text=[draft.title,draft.body,draft.instruction].join('\n');
+  if(!text.trim()||sensitiveInput(text)||instructionOverride(text)||/[\w.+-]+@[\w.-]+\.[a-z]{2,}/i.test(text))return '';
+  const answer=await geminiCommentRequest({editorial:true,messages:[{role:'system',content:'Você auxilia a equipe editorial do Guaraná, mascote lobo-guará oficial do ITA. Revise ou complemente o rascunho no idioma original, de forma amigável e inclusiva. Preserve fatos, não invente funcionalidades, não prometa ações. Entregue somente o texto proposto, até 5000 caracteres. Não inclua dados pessoais ou credenciais. Se conteúdo perigoso ou sexual explícito, responda ABSTER.'},{role:'user',content:JSON.stringify({kind:draft.kind,title:draft.title,body:draft.body,instruction:draft.instruction})}]});
+  const result=safeText(answer,5000);
+  return result&&!/^abster[.!]?$/i.test(result)&&!sensitiveInput(result)&&!unsafeGeneratedText(result)?result:'';
+ };
  pool.adminComment=async job=>{
   let visualParts=[];
   if(visionEnabled&&job?.post?.type!=='quiz'&&job?.post?.type!=='question'){
@@ -370,7 +382,7 @@ async function main(){
  const state=await new State(env.GUARANA_STATE_DIR||'/state').load();
  const basePool=createPool(env,{log:(event,code)=>console.log(JSON.stringify({event,...(code?{code}:{})}))});
  const pool=env.GUARANA_GEMINI_DEV==='1'
-  ? require('./gemini-dev').createDevGeminiPool(basePool,{key:env.GEMINI_API_KEY,log:(event,code)=>console.log(JSON.stringify({event,...(code?{code}:{})}))})
+  ? require('./gemini-dev').createDevGeminiPool(basePool,{keys:require('./gemini-keys').readGeminiKeys(env),log:(event,code)=>console.log(JSON.stringify({event,...(code?{code}:{})}))})
   : basePool;
  let closing=false,timer,work=Promise.resolve();
  const presence=env.GUARANA_PRESENCE_ENABLED==='1'?require('./presence').createPresenceWorker({
@@ -384,7 +396,23 @@ async function main(){
   presenceTimer=setTimeout(()=>{presenceWork=presence.poll().finally(schedulePresence);},60000);
  };
 
+ const editorialRequest=async (route,body)=>{
+  const res=await fetch(new URL(route,base),{method:'POST',redirect:'error',signal:AbortSignal.timeout(5000),headers:{'content-type':'application/json',authorization:'Bearer '+env.ITA_BOT_API_KEY},body:JSON.stringify(body)});
+  if(!res.ok)throw Object.assign(Error('editorial unavailable'),{statusCode:res.status});
+  return res.json();
+ };
+ const editorialTick=async()=>{
+  if(closing||!basePool.editorialEnabled)return;
+  try{
+   const {job}=await editorialRequest('official/editorial/claim',{});
+   if(!job||closing)return;
+   const content=await basePool.editorial(job.draft);
+   if(!closing)await editorialRequest('official/editorial/'+encodeURIComponent(job.uuid)+'/finish',{lease:job.lease,content});
+  }catch(e){if(!closing)console.log(JSON.stringify({event:'editorial_unavailable',code:e.statusCode||0}));}
+ };
  const tick=async()=>{
+  if(closing)return;
+  await editorialTick();
   if(closing)return;
   try{
    const {job}=await client.official.commentDrafts.claim({signal:AbortSignal.timeout(5000)});

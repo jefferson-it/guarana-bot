@@ -23,15 +23,16 @@ function buildTurn(index,history=[]){
  const facts=catalog.filter(row=>ids.includes(row.id)).map(row=>({question:row.q[0],answer:row.a[0]}));
  return [...history.slice(-6),{role:'user',parts:[{text:JSON.stringify({question,officialFAQ:facts})}]}];
 }
-async function generate({key,contents,fetchImpl=fetch,systemInstruction=PERSONA,timeoutMs=20000}){
+async function generate({key,contents,fetchImpl=fetch,systemInstruction=PERSONA,timeoutMs=20000,maxOutputTokens=512,requireComplete=false}){
  if(typeof key!=='string'||!key.trim()||/\s/.test(key))throw Error('Chave ausente ou inválida');
  const res=await fetchImpl('https://generativelanguage.googleapis.com/v1beta/models/'+MODEL+':generateContent',{
   method:'POST',redirect:'error',signal:AbortSignal.timeout(timeoutMs),
   headers:{'content-type':'application/json','x-goog-api-key':key},
-  body:JSON.stringify({systemInstruction:{parts:[{text:systemInstruction}]},contents,generationConfig:{maxOutputTokens:512,temperature:0.7}})
+  body:JSON.stringify({systemInstruction:{parts:[{text:systemInstruction}]},contents,generationConfig:{maxOutputTokens,temperature:0.7}})
  });
  if(!res.ok)throw Error('Gemini HTTP '+res.status);
  const json=await res.json();
+ if(requireComplete&&json.candidates?.[0]?.finishReason!=='STOP')throw Error('Gemini resposta incompleta');
  const answer=json.candidates?.[0]?.content?.parts?.filter(p=>!p.thought&&typeof p.text==='string').map(p=>p.text).join('').trim();
  if(!answer)throw Error('Gemini não retornou texto');
  return answer;

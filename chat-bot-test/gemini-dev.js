@@ -25,8 +25,9 @@ const prompts=Object.freeze({
  piada:'Crie uma piada curta, original e apropriada para todas as idades sobre um lobo-guará e tecnologia.',
  historia:'Crie uma micro-história fictícia de três frases sobre um lobo-guará ajudando uma comunidade.'
 });
-function createDevGeminiPool(base,{key,clock=Date.now,generateImpl=generate,log=()=>{},limit=15}={}){
- if(!key)throw Error('Chave Gemini ausente');
+function createDevGeminiPool(base,{key,keys=key?[key]:[],clock=Date.now,generateImpl=generate,log=()=>{},limit=15}={}){
+ if(!keys.length)throw Error('Chave Gemini ausente');
+ const requestGemini=require('./gemini-keys').createGeminiRequester(keys,generateImpl);
  let used=0,day='',paused=false,active=false;
  async function request(question,event){
   const date=new Date(clock()).toISOString().slice(0,10);
@@ -34,7 +35,7 @@ function createDevGeminiPool(base,{key,clock=Date.now,generateImpl=generate,log=
   if(paused||active||used>=limit)return null;
   active=true;used++;
   try{
-   const answer=await generateImpl({key,contents:[{role:'user',parts:[{text:question}]}]});
+   const answer=await requestGemini({contents:[{role:'user',parts:[{text:question}]}]});
    log(event);return answer;
   }catch(e){
    if(/HTTP (401|403|429)/.test(e.message))paused=true;

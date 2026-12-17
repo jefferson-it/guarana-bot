@@ -33,5 +33,25 @@ services:
     cpus: 1.5
     mem_limit: 384m
     memswap_limit: 384m
+  vision:
+    <<: *hardening
+    profiles: ["vision"]
+    image: guarana/vision:local
+    build:
+      context: .
+      target: primary
+    network_mode: host
+    env_file: ./chat-bot-test/.env.vision
+    environment:
+      OMP_NUM_THREADS: "2"
+      OPENBLAS_NUM_THREADS: "1"
+    command: ["flock","--no-fork","--nonblock","/state/vision.lock","/opt/vision/bin/python","local_visual_worker.py"]
+    restart: unless-stopped
+    volumes:
+      - vision-state:/state
+    cpus: 1.5
+    mem_limit: 768m
+    memswap_limit: 768m
 volumes:
+  vision-state:
   state:

@@ -10,3 +10,5 @@ __pycache__/
 models/
 
 !.env.fallback.example
+
+!.env.vision.example

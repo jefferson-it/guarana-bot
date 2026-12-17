@@ -5,4 +5,4 @@
 - state.js: recibos idempotentes sem conteúdo.
 - Testes ativos: node --test test/faq-only.test.js test/support.test.js.
 - O executor não publica rascunhos administrativos; painel publica após autorização. Respostas a menções públicas usam mentionOnly e recibos idempotentes. Nunca encaminhar conversa privada ao provedor.
-- index.js, worker.py, visão e gateway antigos são históricos; não iniciar na configuração padrão.
+- index.js, worker.py e gateway antigos são históricos; não iniciar na configuração padrão. local_visual_worker.py é o serviço opt-in independente de moderação visual, sem Gemini.
